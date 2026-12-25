@@ -111,14 +111,15 @@ function diverge(data,{fmt,unit,tipf,one}){return w=>{const rh=XH?Math.max(30,Ma
   T(s,X(0),h-6,unit,{'text-anchor':one?(neg?'end':'start'):'middle'});return s}}
 
 /* Small line charts, one panel each */
-function panels(all0,{i0,fmt,axis,shared,per,note,ph:ph0=150}){return w=>{const series=XH&&w<520?all0.slice(0,6):all0,cols=XH&&w<520?2:per(w),gap=18,pw=(w-gap*(cols-1))/cols,rows=Math.ceil(series.length/cols),ph=XH?Math.max(46,Math.min(230,(XH+6)/rows-40)):ph0,HH=ph+40,h=rows*HH-6,s=frame(w,h,{}),n=series[0].v.length,ml=44,all=Math.max(...series.flatMap(q=>q.v)),G=[];
+function panels(all0,{i0,fmt,axis,shared,per,note,peak,ph:ph0=150}){return w=>{const series=XH&&w<520?all0.slice(0,6):all0,cols=XH&&w<520?2:per(w),gap=18,pw=(w-gap*(cols-1))/cols,rows=Math.ceil(series.length/cols),ph=XH?Math.max(46,Math.min(230,(XH+6)/rows-40)):ph0,HH=ph+40,h=rows*HH-6,s=frame(w,h,{}),n=series[0].v.length,ml=44,all=Math.max(...series.flatMap(q=>q.v)),G=[];
   series.forEach((q,k)=>{const ox=(k%cols)*(pw+gap),oy=Math.floor(k/cols)*HH,g=svgEl('g',{transform:`translate(${ox},${oy})`}),hi=(shared?all:Math.max(...q.v))*1.08,X=i=>ml+(pw-ml-6)*i/(n-1),Y=v=>30+(ph-30)*(1-v/hi);
-    g.append(svgEl('text',{x:0,y:13,'font-size':13.5,'font-weight':600,fill:C.ink},q.n),svgEl('text',{x:pw-4,y:13,'text-anchor':'end','font-size':13,'font-weight':600,fill:C.ink},fmt(q.v[n-1])));
+    const val=svgEl('text',{x:pw-4,y:13,'text-anchor':'end','font-size':13,'font-weight':600,fill:C.ink},fmt(q.v[n-1]));g.append(svgEl('text',{x:0,y:13,'font-size':13.5,'font-weight':600,fill:C.ink},q.n),val);
     ticks(0,hi,3).forEach(v=>{g.append(svgEl('line',{x1:ml,x2:pw-4,y1:Y(v),y2:Y(v),stroke:v?C.grid:C.axis}),svgEl('text',{x:ml-6,y:Y(v)+4,'text-anchor':'end','font-size':11,fill:C.soft},axis(v)))});
     const pts=q.v.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join('L');g.append(svgEl('path',{d:`M${X(0)},${Y(0)}L${pts}L${X(n-1)},${Y(0)}z`,fill:q.c,opacity:.1}),svgEl('path',{d:'M'+pts,fill:'none',stroke:q.c,'stroke-width':2,'stroke-linejoin':'round'}),svgEl('circle',{cx:X(n-1),cy:Y(q.v[n-1]),r:3.5,fill:q.c,stroke:'#fff','stroke-width':1.5}));
     [0,n-1].forEach(i=>g.append(svgEl('text',{x:X(i),y:ph+14,'text-anchor':i?'end':'start','font-size':11,fill:C.soft},mon(i+i0))));
-    const dot=svgEl('circle',{r:4,fill:q.c,stroke:'#fff','stroke-width':2,opacity:0});g.append(dot);G.push({ox,oy,X,Y,q,dot});s.append(g)});
-  const mv=e=>{const r=s.getBoundingClientRect(),f=w/r.width,x=(e.clientX-r.left)*f,y=(e.clientY-r.top)*f,p=G.find(p=>x>=p.ox-gap/2&&x<p.ox+pw+gap/2&&y>=p.oy&&y<p.oy+HH);if(!p){out();return}const i=Math.max(0,Math.min(n-1,Math.round((x-p.ox-ml)/(pw-ml-6)*(n-1))));G.forEach(z=>{z.dot.setAttribute('cx',z.X(i));z.dot.setAttribute('cy',z.Y(z.q.v[i]));z.dot.setAttribute('opacity',1)});showTip(e,'12 months to '+mon(i+i0),[[p.q.n,fmt(p.q.v[i]),p.q.c]])},out=()=>{hideTip();G.forEach(z=>z.dot.setAttribute('opacity',0))};
+    const p=q.v.indexOf(Math.max(...q.v)),pk=svgEl('g');if(peak&&p<n-1){const px=X(p),t='High: '+fmt(q.v[p])+', '+mon(p+i0),lw=tw(t,11.5,1),left=px+8+lw>pw-4;pk.append(svgEl('circle',{cx:px,cy:Y(q.v[p]),r:4,fill:'#fff',stroke:q.c,'stroke-width':2}),svgEl('text',{x:left?px-8:px+8,y:Y(q.v[p])-1,'text-anchor':left?'end':'start','font-size':11.5,'font-weight':600,fill:C.ink,stroke:'#fff','stroke-width':3,'paint-order':'stroke'},t));g.append(pk)}
+    const dot=svgEl('circle',{r:4,fill:q.c,stroke:'#fff','stroke-width':2,opacity:0});g.append(dot);G.push({ox,oy,X,Y,q,dot,val,pk});s.append(g)});
+  const mv=e=>{const r=s.getBoundingClientRect(),f=w/r.width,x=(e.clientX-r.left)*f,y=(e.clientY-r.top)*f,p=G.find(p=>x>=p.ox-gap/2&&x<p.ox+pw+gap/2&&y>=p.oy&&y<p.oy+HH);if(!p){out();return}const i=Math.max(0,Math.min(n-1,Math.round((x-p.ox-ml)/(pw-ml-6)*(n-1))));G.forEach(z=>{z.dot.setAttribute('cx',z.X(i));z.dot.setAttribute('cy',z.Y(z.q.v[i]));z.dot.setAttribute('opacity',1);z.pk.setAttribute('opacity',.25);z.val.textContent=fmt(z.q.v[i])+(pw>250?' · '+mon(i+i0):'')});showTip(e,'12 months to '+mon(i+i0),[[p.q.n,fmt(p.q.v[i]),p.q.c]])},out=()=>{hideTip();G.forEach(z=>{z.dot.setAttribute('opacity',0);z.pk.setAttribute('opacity',1);z.val.textContent=fmt(z.q.v[n-1])})};
   s.addEventListener('pointermove',mv);s.addEventListener('pointerleave',out);return s}}
 
 /* Then and now, two dots per row */
@@ -223,6 +224,7 @@ filters('f-year',[{k:'a',t:'Show',v:'units',sel:1,o:OPTS}],({a})=>{const{isU,v,f
 {const Y0=D.wy.price,seg=D.seg.price,ys=[2000,2010,2019].map(y=>[String(y),String(y)]);
 filters('f-hundred',[{k:'y',t:'Year',v:'now',o:[...ys,['now','Now']]}],({y})=>{const get=(q,j)=>y==='now'?sum12(D.wm.price[q],N-1,j):Y0[q][y][j],tot=j=>seg.reduce((p,q)=>p+get(q,j),0),rows=seg.map((q,k)=>({n:nm(q),c:COL.price[k],a:100*get(q,1)/tot(1),b:100*get(q,0)/tot(0)})).reverse(),t=rows[0];
   card('hundred',{title:`Watches over CHF 3,000: ${Math.round(t.a)}% of the watches, ${Math.round(t.b)}% of the money${y==='now'?'':' in '+y}`,sub:`Same watches, counted two ways. Swiss exports by export price, ${y==='now'?L12:y}, finished watches only`,draw:flow(rows)})})}
+let view='split',drawLevels=()=>{};
 const DIM={price:'price',material:'metal',movement:'movement'};
 filters('f-what',[{k:'d',t:'Split by',v:'price',o:[['price','Price'],['material','Metal'],['movement','Movement']]},{k:'j',t:'Count',v:'1',o:[['1','Watches'],['0','Francs']]}],({d,j})=>{j=+j;
   const segs=D.seg[d],cols=COL[d],W=D.wm[d],Y=D.wy[d],all=W['All watches'],of=j?'the number of watches':'export value',unit=j?millions:bn;
@@ -241,7 +243,12 @@ filters('f-what',[{k:'d',t:'Split by',v:'price',o:[['price','Price'],['material'
   const dv=big.map((r,k)=>({n:nm(r.q),v:r.b-r.a,a:r.a,b:r.b}));
   card('share-since',{title:'Change in share since 2000',sub:`Percentage points of ${of}: 2000 against the ${L12}`,draw:diverge(dv,{fmt:v=>sg(v),unit:'No change',tipf:r=>[['of '+of+' in 2000',r.a.toFixed(1)+'%'],['now',r.b.toFixed(1)+'%']]})});
   const lv=segs.map((q,k)=>{const v=Array.from({length:n},(_,i)=>sum12(W[q],i+i0,j));const p=v.indexOf(Math.max(...v)),z=100*(1-v[n-1]/v[p]);return{q,n:nm(q),c:cols[k],v,p,z}}),w0=lv.slice().sort((a,b)=>b.z-a.z)[0];
-  card('levels',{detail:1,title:`${what(w0.q)}: ${w0.z.toFixed(0)}% below the high of ${mon(w0.p+i0)}`,sub:`${j?'Number of watches':'Export value'} by ${DIM[d]}, 12-month totals. Each panel has its own scale, starting at zero`,draw:panels(lv,{i0,fmt:unit,axis:j?(v=>v>=1000?+(v/1000).toFixed(1)+'m':v?f0(v)+'k':'0'):(v=>v>=1000?+(v/1000).toFixed(1)+'bn':v?f0(v)+'m':'0'),per:w=>w<520?1:segs.length===5&&w>820?3:2})})});
+  drawLevels=()=>{const ax=j?(v=>v>=1000?+(v/1000).toFixed(1)+'m':v?f0(v)+'k':'0'):(v=>v>=1000?+(v/1000).toFixed(1)+'bn':v?f0(v)+'m':'0'),ttl=`${what(w0.q)}: ${w0.z.toFixed(0)}% below the high of ${mon(w0.p+i0)}`,head=`${j?'Number of watches':'Export value'} by ${DIM[d]}, 12-month totals`,x=i=>'12 months to '+mon(i),lg=lv.map(q=>[q.n,q.c,1]);
+   if(view==='one')card('levels',{detail:1,title:ttl,sub:head+'. All on one scale, so you can see which group is biggest',legend:lg,draw:lines(lv,{i0,fmt:unit,axis:ax,zero:1,x})});
+   else if(view==='start'){const z=lv.map(q=>({...q,v:q.v.map(a=>100*(a/q.v[0]-1))})),o=z.slice().sort((a,b)=>b.v[n-1]-a.v[n-1]),a=o[0],b=o[o.length-1],w=q=>(q.v[n-1]>=0?'up ':'down ')+Math.abs(q.v[n-1]).toFixed(0)+'%';
+    card('levels',{detail:1,title:`Since 2013: ${low(what(a.q))} ${w(a)}, ${low(what(b.q))} ${w(b)}`,sub:head+'. Change since 2013, so every group starts from the same place',legend:lg,draw:lines(z,{i0,fmt:v=>sg(v,0)+'%',axis:v=>v?sg(v,0)+'%':'0',zero:1,x})})}
+   else card('levels',{detail:1,title:ttl,sub:`${head}. Each panel has its own scale, starting at zero`,draw:panels(lv,{i0,fmt:unit,axis:ax,peak:1,per:w=>w<520?1:segs.length===5&&w>820?3:2})})};drawLevels()});
+filters('f-view',[{k:'v',t:'View',v:'split',o:[['split','Side by side'],['one','All together'],['start','Same starting point']]}],({v})=>{if(v===view)return;view=v;drawLevels()});
 
 /* ---------- Where they go ---------- */
 {const ys=D.tot.map(t=>t[0]),ful=FULL&&ys[ys.length-1]===LY,yy=ful?ys:[...ys,null],rows=D.mk.map(a=>({n:a,v:yy.map(y=>y?D.my[a][y]:sum12(D.mm[a],N-1))})),first=yy.map((_,i)=>rows.slice().sort((p,q)=>q.v[i]-p.v[i])[0].n),end=rows.slice().sort((p,q)=>q.v[yy.length-1]-p.v[yy.length-1]).map(r=>r.n);
