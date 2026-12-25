@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Credit is required. Please cite SDC Exports as below, with the link."
+type: dataset
+title: "SDC Exports: Swiss watch exports in charts and tables"
+authors:
+  - name: "ScrewDownCrown (SDC)"
+    website: "https://www.screwdowncrown.com"
+url: "https://exports.screwdowncrown.com"
+repository-code: "https://github.com/kingflum/sdc-exports"
+date-released: 2026-12-25
+abstract: "Swiss watch exports by value, number of watches, price, metal, movement and market. Yearly since 2000 and monthly since 2013, refreshed when the Federation of the Swiss Watch Industry publishes. Historical archive collected by Hamza Masood."
