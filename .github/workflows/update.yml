@@ -1,0 +1,48 @@
+name: Check for new figures and rebuild the page
+
+on:
+  schedule:
+    - cron: "10 8,14 * * *"   # twice a day; nothing is changed unless the federation has published
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["*.py", "*.js", "*.html", "config.json", "site/brand/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: exports
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Fetch and check the newest tables
+        run: python3 update.py
+      - name: Build the page
+        run: python3 build.py
+      - name: Save
+        id: save
+        run: |
+          git config user.name "SDC Exports"
+          git config user.email "noreply@screwdowncrown.com"
+          git add -A
+          if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; else git commit -q -m "Update $(date -u +%Y-%m-%d)"; git push -q origin HEAD:main; echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/configure-pages@v5
+        if: steps.save.outputs.changed == 'yes' || github.event_name != 'schedule'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.save.outputs.changed == 'yes' || github.event_name != 'schedule'
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        if: steps.save.outputs.changed == 'yes' || github.event_name != 'schedule'

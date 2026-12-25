@@ -1,0 +1,3336 @@
+breakdown,area,year,month,value_mil_chf
+market,China,2013,1,108.3
+market,China,2013,2,101.8
+market,China,2013,3,113.3
+market,China,2013,4,111.6
+market,China,2013,5,118.4
+market,China,2013,6,124.4
+market,China,2013,7,113.4
+market,China,2013,8,113.8
+market,China,2013,9,130.8
+market,China,2013,10,140.9
+market,China,2013,11,127.2
+market,China,2013,12,142.5
+market,China,2014,1,110.9
+market,China,2014,2,101.2
+market,China,2014,3,111.4
+market,China,2014,4,94.2
+market,China,2014,5,116.8
+market,China,2014,6,115.9
+market,China,2014,7,169.0
+market,China,2014,8,132.1
+market,China,2014,9,125.2
+market,China,2014,10,129.0
+market,China,2014,11,92.1
+market,China,2014,12,103.7
+market,China,2015,1,115.8
+market,China,2015,2,108.3
+market,China,2015,3,108.8
+market,China,2015,4,140.1
+market,China,2015,5,106.4
+market,China,2015,6,113.6
+market,China,2015,7,114.0
+market,China,2015,8,81.2
+market,China,2015,9,108.9
+market,China,2015,10,122.3
+market,China,2015,11,107.9
+market,China,2015,12,109.4
+market,China,2016,1,113.6
+market,China,2016,2,100.9
+market,China,2016,3,93.8
+market,China,2016,4,89.8
+market,China,2016,5,86.3
+market,China,2016,6,106.5
+market,China,2016,7,107.1
+market,China,2016,8,104.9
+market,China,2016,9,108.3
+market,China,2016,10,126.0
+market,China,2016,11,116.4
+market,China,2016,12,139.8
+market,China,2017,1,122.5
+market,China,2017,2,107.7
+market,China,2017,3,129.2
+market,China,2017,4,125.0
+market,China,2017,5,116.0
+market,China,2017,6,119.0
+market,China,2017,7,130.7
+market,China,2017,8,108.3
+market,China,2017,9,109.7
+market,China,2017,10,149.0
+market,China,2017,11,162.7
+market,China,2017,12,156.9
+market,China,2018,1,176.8
+market,China,2018,2,131.3
+market,China,2018,3,120.7
+market,China,2018,4,138.8
+market,China,2018,5,124.0
+market,China,2018,6,124.1
+market,China,2018,7,130.3
+market,China,2018,8,128.4
+market,China,2018,9,128.6
+market,China,2018,10,185.7
+market,China,2018,11,187.7
+market,China,2018,12,141.4
+market,China,2019,1,150.8
+market,China,2019,2,151.2
+market,China,2019,3,141.1
+market,China,2019,4,131.4
+market,China,2019,5,224.9
+market,China,2019,6,127.2
+market,China,2019,7,152.2
+market,China,2019,8,146.0
+market,China,2019,9,162.1
+market,China,2019,10,218.6
+market,China,2019,11,177.6
+market,China,2019,12,211.2
+market,China,2020,1,161.2
+market,China,2020,2,73.4
+market,China,2020,3,156.0
+market,China,2020,4,110.3
+market,China,2020,5,102.2
+market,China,2020,6,188.1
+market,China,2020,7,242.1
+market,China,2020,8,211.7
+market,China,2020,9,289.7
+market,China,2020,10,252.3
+market,China,2020,11,301.2
+market,China,2020,12,306.6
+market,China,2021,1,255.2
+market,China,2021,2,191.5
+market,China,2021,3,312.7
+market,China,2021,4,229.9
+market,China,2021,5,264.0
+market,China,2021,6,246.4
+market,China,2021,7,266.3
+market,China,2021,8,226.8
+market,China,2021,9,235.7
+market,China,2021,10,268.8
+market,China,2021,11,239.4
+market,China,2021,12,230.2
+market,China,2022,1,224.0
+market,China,2022,2,234.6
+market,China,2022,3,227.4
+market,China,2022,4,97.0
+market,China,2022,5,91.9
+market,China,2022,6,235.0
+market,China,2022,7,315.2
+market,China,2022,8,261.8
+market,China,2022,9,271.1
+market,China,2022,10,220.1
+market,China,2022,11,212.0
+market,China,2022,12,178.4
+market,China,2023,1,185.2
+market,China,2023,2,253.9
+market,China,2023,3,256.8
+market,China,2023,4,202.4
+market,China,2023,5,237.4
+market,China,2023,6,256.3
+market,China,2023,7,261.5
+market,China,2023,8,190.3
+market,China,2023,9,256.1
+market,China,2023,10,273.5
+market,China,2023,11,207.6
+market,China,2023,12,186.7
+market,China,2024,1,194.4
+market,China,2024,2,193.4
+market,China,2024,3,159.0
+market,China,2024,4,189.5
+market,China,2024,5,200.4
+market,China,2024,6,162.8
+market,China,2024,7,175.7
+market,China,2024,8,179.1
+market,China,2024,9,128.8
+market,China,2024,10,167.4
+market,China,2024,11,151.6
+market,China,2024,12,151.2
+market,China,2025,1,137.8
+market,China,2025,2,145.1
+market,China,2025,3,140.6
+market,China,2025,4,131.7
+market,China,2025,5,165.6
+market,China,2025,6,172.9
+market,China,2025,7,164.2
+market,China,2025,8,115.3
+market,China,2025,9,151.7
+market,China,2025,10,190.0
+market,China,2025,11,148.5
+market,China,2025,12,140.9
+market,China,2026,1,144.7
+market,China,2026,2,129.2
+market,China,2026,3,146.6
+market,China,2026,4,154.2
+market,China,2026,5,130.1
+market,China,2026,6,144.4
+market,China,2026,7,133.9
+market,China,2026,8,133.5
+market,China,2026,9,130.1
+market,China,2026,10,166.9
+market,China,2026,11,94.9
+market,France,2013,1,85.1
+market,France,2013,2,78.6
+market,France,2013,3,73.3
+market,France,2013,4,103.4
+market,France,2013,5,107.5
+market,France,2013,6,112.9
+market,France,2013,7,119.5
+market,France,2013,8,71.0
+market,France,2013,9,100.4
+market,France,2013,10,111.5
+market,France,2013,11,126.4
+market,France,2013,12,101.1
+market,France,2014,1,81.2
+market,France,2014,2,78.2
+market,France,2014,3,70.5
+market,France,2014,4,95.5
+market,France,2014,5,110.7
+market,France,2014,6,95.0
+market,France,2014,7,99.8
+market,France,2014,8,79.0
+market,France,2014,9,101.2
+market,France,2014,10,109.5
+market,France,2014,11,102.3
+market,France,2014,12,96.9
+market,France,2015,1,81.3
+market,France,2015,2,82.3
+market,France,2015,3,74.8
+market,France,2015,4,111.3
+market,France,2015,5,107.8
+market,France,2015,6,118.7
+market,France,2015,7,153.0
+market,France,2015,8,88.5
+market,France,2015,9,105.4
+market,France,2015,10,117.4
+market,France,2015,11,96.4
+market,France,2015,12,88.6
+market,France,2016,1,85.3
+market,France,2016,2,77.8
+market,France,2016,3,69.6
+market,France,2016,4,76.3
+market,France,2016,5,88.0
+market,France,2016,6,93.1
+market,France,2016,7,108.3
+market,France,2016,8,67.8
+market,France,2016,9,82.6
+market,France,2016,10,80.7
+market,France,2016,11,78.1
+market,France,2016,12,78.1
+market,France,2017,1,62.2
+market,France,2017,2,71.4
+market,France,2017,3,69.3
+market,France,2017,4,79.6
+market,France,2017,5,96.8
+market,France,2017,6,92.3
+market,France,2017,7,106.6
+market,France,2017,8,66.5
+market,France,2017,9,75.8
+market,France,2017,10,81.7
+market,France,2017,11,93.2
+market,France,2017,12,86.0
+market,France,2018,1,74.2
+market,France,2018,2,74.1
+market,France,2018,3,78.0
+market,France,2018,4,84.4
+market,France,2018,5,113.4
+market,France,2018,6,131.4
+market,France,2018,7,105.6
+market,France,2018,8,60.7
+market,France,2018,9,75.9
+market,France,2018,10,91.8
+market,France,2018,11,105.5
+market,France,2018,12,76.3
+market,France,2019,1,65.6
+market,France,2019,2,71.9
+market,France,2019,3,76.2
+market,France,2019,4,84.4
+market,France,2019,5,125.3
+market,France,2019,6,103.5
+market,France,2019,7,92.6
+market,France,2019,8,66.8
+market,France,2019,9,88.4
+market,France,2019,10,114.1
+market,France,2019,11,87.8
+market,France,2019,12,97.2
+market,France,2020,1,81.3
+market,France,2020,2,82.1
+market,France,2020,3,40.5
+market,France,2020,4,4.9
+market,France,2020,5,29.4
+market,France,2020,6,62.5
+market,France,2020,7,64.6
+market,France,2020,8,46.6
+market,France,2020,9,60.9
+market,France,2020,10,70.3
+market,France,2020,11,62.5
+market,France,2020,12,62.4
+market,France,2021,1,63.3
+market,France,2021,2,66.6
+market,France,2021,3,75.8
+market,France,2021,4,59.7
+market,France,2021,5,66.4
+market,France,2021,6,88.1
+market,France,2021,7,102.4
+market,France,2021,8,53.2
+market,France,2021,9,91.7
+market,France,2021,10,81.3
+market,France,2021,11,121.7
+market,France,2021,12,83.8
+market,France,2022,1,72.4
+market,France,2022,2,81.3
+market,France,2022,3,92.0
+market,France,2022,4,89.1
+market,France,2022,5,125.9
+market,France,2022,6,113.0
+market,France,2022,7,114.3
+market,France,2022,8,69.5
+market,France,2022,9,98.1
+market,France,2022,10,104.1
+market,France,2022,11,121.2
+market,France,2022,12,103.0
+market,France,2023,1,85.1
+market,France,2023,2,97.9
+market,France,2023,3,105.7
+market,France,2023,4,106.2
+market,France,2023,5,122.3
+market,France,2023,6,129.2
+market,France,2023,7,98.1
+market,France,2023,8,79.1
+market,France,2023,9,116.6
+market,France,2023,10,111.7
+market,France,2023,11,118.4
+market,France,2023,12,109.6
+market,France,2024,1,93.4
+market,France,2024,2,103.9
+market,France,2024,3,93.4
+market,France,2024,4,107.2
+market,France,2024,5,144.3
+market,France,2024,6,130.9
+market,France,2024,7,111.8
+market,France,2024,8,81.6
+market,France,2024,9,111.8
+market,France,2024,10,107.2
+market,France,2024,11,124.4
+market,France,2024,12,102.0
+market,France,2025,1,90.0
+market,France,2025,2,97.2
+market,France,2025,3,91.6
+market,France,2025,4,113.0
+market,France,2025,5,121.4
+market,France,2025,6,122.6
+market,France,2025,7,114.6
+market,France,2025,8,73.7
+market,France,2025,9,108.0
+market,France,2025,10,119.0
+market,France,2025,11,124.1
+market,France,2025,12,153.9
+market,France,2026,1,107.4
+market,France,2026,2,123.3
+market,France,2026,3,119.1
+market,France,2026,4,128.3
+market,France,2026,5,145.1
+market,France,2026,6,196.6
+market,France,2026,7,177.6
+market,France,2026,8,113.9
+market,France,2026,9,184.7
+market,France,2026,10,177.5
+market,France,2026,11,171.9
+market,Germany,2013,1,92.5
+market,Germany,2013,2,100.8
+market,Germany,2013,3,94.2
+market,Germany,2013,4,102.4
+market,Germany,2013,5,112.5
+market,Germany,2013,6,106.0
+market,Germany,2013,7,122.3
+market,Germany,2013,8,96.8
+market,Germany,2013,9,114.3
+market,Germany,2013,10,132.1
+market,Germany,2013,11,137.0
+market,Germany,2013,12,96.3
+market,Germany,2014,1,90.8
+market,Germany,2014,2,93.5
+market,Germany,2014,3,86.3
+market,Germany,2014,4,103.4
+market,Germany,2014,5,101.3
+market,Germany,2014,6,103.4
+market,Germany,2014,7,114.3
+market,Germany,2014,8,81.5
+market,Germany,2014,9,108.9
+market,Germany,2014,10,125.1
+market,Germany,2014,11,117.2
+market,Germany,2014,12,98.0
+market,Germany,2015,1,87.7
+market,Germany,2015,2,89.9
+market,Germany,2015,3,90.7
+market,Germany,2015,4,105.7
+market,Germany,2015,5,101.9
+market,Germany,2015,6,111.5
+market,Germany,2015,7,117.0
+market,Germany,2015,8,93.2
+market,Germany,2015,9,117.3
+market,Germany,2015,10,119.2
+market,Germany,2015,11,112.7
+market,Germany,2015,12,86.2
+market,Germany,2016,1,94.6
+market,Germany,2016,2,95.9
+market,Germany,2016,3,92.6
+market,Germany,2016,4,94.0
+market,Germany,2016,5,87.0
+market,Germany,2016,6,94.5
+market,Germany,2016,7,89.9
+market,Germany,2016,8,79.8
+market,Germany,2016,9,93.6
+market,Germany,2016,10,91.3
+market,Germany,2016,11,103.8
+market,Germany,2016,12,84.6
+market,Germany,2017,1,87.9
+market,Germany,2017,2,84.5
+market,Germany,2017,3,81.9
+market,Germany,2017,4,89.7
+market,Germany,2017,5,90.8
+market,Germany,2017,6,90.5
+market,Germany,2017,7,102.0
+market,Germany,2017,8,86.0
+market,Germany,2017,9,87.4
+market,Germany,2017,10,96.9
+market,Germany,2017,11,103.9
+market,Germany,2017,12,76.3
+market,Germany,2018,1,84.7
+market,Germany,2018,2,89.6
+market,Germany,2018,3,86.2
+market,Germany,2018,4,101.2
+market,Germany,2018,5,99.2
+market,Germany,2018,6,100.3
+market,Germany,2018,7,93.9
+market,Germany,2018,8,86.4
+market,Germany,2018,9,89.1
+market,Germany,2018,10,106.0
+market,Germany,2018,11,106.0
+market,Germany,2018,12,81.8
+market,Germany,2019,1,85.0
+market,Germany,2019,2,81.4
+market,Germany,2019,3,80.7
+market,Germany,2019,4,103.6
+market,Germany,2019,5,102.5
+market,Germany,2019,6,97.5
+market,Germany,2019,7,91.6
+market,Germany,2019,8,83.3
+market,Germany,2019,9,101.9
+market,Germany,2019,10,108.4
+market,Germany,2019,11,104.1
+market,Germany,2019,12,87.2
+market,Germany,2020,1,88.8
+market,Germany,2020,2,87.4
+market,Germany,2020,3,54.3
+market,Germany,2020,4,18.6
+market,Germany,2020,5,48.1
+market,Germany,2020,6,77.0
+market,Germany,2020,7,90.6
+market,Germany,2020,8,77.3
+market,Germany,2020,9,75.3
+market,Germany,2020,10,90.3
+market,Germany,2020,11,103.3
+market,Germany,2020,12,76.0
+market,Germany,2021,1,76.6
+market,Germany,2021,2,70.9
+market,Germany,2021,3,76.0
+market,Germany,2021,4,92.0
+market,Germany,2021,5,86.6
+market,Germany,2021,6,87.2
+market,Germany,2021,7,96.6
+market,Germany,2021,8,81.1
+market,Germany,2021,9,97.5
+market,Germany,2021,10,102.0
+market,Germany,2021,11,109.2
+market,Germany,2021,12,85.7
+market,Germany,2022,1,87.4
+market,Germany,2022,2,97.5
+market,Germany,2022,3,108.9
+market,Germany,2022,4,104.3
+market,Germany,2022,5,108.3
+market,Germany,2022,6,107.2
+market,Germany,2022,7,109.1
+market,Germany,2022,8,91.6
+market,Germany,2022,9,119.1
+market,Germany,2022,10,130.6
+market,Germany,2022,11,125.1
+market,Germany,2022,12,103.1
+market,Germany,2023,1,104.9
+market,Germany,2023,2,110.5
+market,Germany,2023,3,121.7
+market,Germany,2023,4,105.4
+market,Germany,2023,5,118.2
+market,Germany,2023,6,125.8
+market,Germany,2023,7,115.3
+market,Germany,2023,8,96.6
+market,Germany,2023,9,114.2
+market,Germany,2023,10,114.4
+market,Germany,2023,11,130.0
+market,Germany,2023,12,101.0
+market,Germany,2024,1,93.2
+market,Germany,2024,2,103.3
+market,Germany,2024,3,105.8
+market,Germany,2024,4,116.2
+market,Germany,2024,5,114.0
+market,Germany,2024,6,119.4
+market,Germany,2024,7,114.8
+market,Germany,2024,8,102.4
+market,Germany,2024,9,121.2
+market,Germany,2024,10,108.8
+market,Germany,2024,11,116.6
+market,Germany,2024,12,90.0
+market,Germany,2025,1,92.5
+market,Germany,2025,2,106.4
+market,Germany,2025,3,113.6
+market,Germany,2025,4,99.4
+market,Germany,2025,5,109.7
+market,Germany,2025,6,125.6
+market,Germany,2025,7,98.0
+market,Germany,2025,8,77.0
+market,Germany,2025,9,103.6
+market,Germany,2025,10,113.0
+market,Germany,2025,11,107.2
+market,Germany,2025,12,71.3
+market,Germany,2026,1,81.5
+market,Germany,2026,2,106.3
+market,Germany,2026,3,109.7
+market,Germany,2026,4,97.3
+market,Germany,2026,5,97.1
+market,Germany,2026,6,117.8
+market,Germany,2026,7,114.2
+market,Germany,2026,8,107.9
+market,Germany,2026,9,105.5
+market,Germany,2026,10,117.7
+market,Germany,2026,11,105.7
+market,Hong Kong,2013,1,315.2
+market,Hong Kong,2013,2,294.9
+market,Hong Kong,2013,3,299.5
+market,Hong Kong,2013,4,338.7
+market,Hong Kong,2013,5,343.7
+market,Hong Kong,2013,6,331.7
+market,Hong Kong,2013,7,381.6
+market,Hong Kong,2013,8,299.8
+market,Hong Kong,2013,9,368.2
+market,Hong Kong,2013,10,404.4
+market,Hong Kong,2013,11,397.7
+market,Hong Kong,2013,12,349.5
+market,Hong Kong,2014,1,291.6
+market,Hong Kong,2014,2,351.2
+market,Hong Kong,2014,3,327.8
+market,Hong Kong,2014,4,370.4
+market,Hong Kong,2014,5,342.1
+market,Hong Kong,2014,6,325.2
+market,Hong Kong,2014,7,375.2
+market,Hong Kong,2014,8,275.2
+market,Hong Kong,2014,9,379.6
+market,Hong Kong,2014,10,426.1
+market,Hong Kong,2014,11,343.7
+market,Hong Kong,2014,12,313.9
+market,Hong Kong,2015,1,307.5
+market,Hong Kong,2015,2,281.7
+market,Hong Kong,2015,3,282.8
+market,Hong Kong,2015,4,260.8
+market,Hong Kong,2015,5,227.9
+market,Hong Kong,2015,6,262.0
+market,Hong Kong,2015,7,259.8
+market,Hong Kong,2015,8,225.4
+market,Hong Kong,2015,9,310.5
+market,Hong Kong,2015,10,262.3
+market,Hong Kong,2015,11,250.6
+market,Hong Kong,2015,12,247.8
+market,Hong Kong,2016,1,207.8
+market,Hong Kong,2016,2,212.6
+market,Hong Kong,2016,3,176.7
+market,Hong Kong,2016,4,217.5
+market,Hong Kong,2016,5,189.5
+market,Hong Kong,2016,6,185.5
+market,Hong Kong,2016,7,175.3
+market,Hong Kong,2016,8,160.7
+market,Hong Kong,2016,9,187.7
+market,Hong Kong,2016,10,211.8
+market,Hong Kong,2016,11,248.8
+market,Hong Kong,2016,12,208.9
+market,Hong Kong,2017,1,199.6
+market,Hong Kong,2017,2,188.2
+market,Hong Kong,2017,3,208.9
+market,Hong Kong,2017,4,180.9
+market,Hong Kong,2017,5,224.3
+market,Hong Kong,2017,6,194.2
+market,Hong Kong,2017,7,204.9
+market,Hong Kong,2017,8,165.2
+market,Hong Kong,2017,9,213.4
+market,Hong Kong,2017,10,245.3
+market,Hong Kong,2017,11,262.1
+market,Hong Kong,2017,12,233.6
+market,Hong Kong,2018,1,240.7
+market,Hong Kong,2018,2,255.3
+market,Hong Kong,2018,3,230.4
+market,Hong Kong,2018,4,261.3
+market,Hong Kong,2018,5,292.3
+market,Hong Kong,2018,6,271.2
+market,Hong Kong,2018,7,259.8
+market,Hong Kong,2018,8,190.6
+market,Hong Kong,2018,9,206.1
+market,Hong Kong,2018,10,272.0
+market,Hong Kong,2018,11,287.9
+market,Hong Kong,2018,12,234.9
+market,Hong Kong,2019,1,245.4
+market,Hong Kong,2019,2,245.7
+market,Hong Kong,2019,3,236.0
+market,Hong Kong,2019,4,251.2
+market,Hong Kong,2019,5,271.8
+market,Hong Kong,2019,6,198.4
+market,Hong Kong,2019,7,258.7
+market,Hong Kong,2019,8,166.4
+market,Hong Kong,2019,9,196.8
+market,Hong Kong,2019,10,191.5
+market,Hong Kong,2019,11,211.5
+market,Hong Kong,2019,12,217.5
+market,Hong Kong,2020,1,185.0
+market,Hong Kong,2020,2,142.7
+market,Hong Kong,2020,3,138.7
+market,Hong Kong,2020,4,42.1
+market,Hong Kong,2020,5,85.2
+market,Hong Kong,2020,6,94.4
+market,Hong Kong,2020,7,147.7
+market,Hong Kong,2020,8,139.0
+market,Hong Kong,2020,9,165.8
+market,Hong Kong,2020,10,198.5
+market,Hong Kong,2020,11,182.2
+market,Hong Kong,2020,12,175.8
+market,Hong Kong,2021,1,169.4
+market,Hong Kong,2021,2,155.9
+market,Hong Kong,2021,3,180.5
+market,Hong Kong,2021,4,188.7
+market,Hong Kong,2021,5,197.1
+market,Hong Kong,2021,6,208.9
+market,Hong Kong,2021,7,194.6
+market,Hong Kong,2021,8,122.9
+market,Hong Kong,2021,9,156.6
+market,Hong Kong,2021,10,173.0
+market,Hong Kong,2021,11,201.8
+market,Hong Kong,2021,12,183.7
+market,Hong Kong,2022,1,151.9
+market,Hong Kong,2022,2,174.5
+market,Hong Kong,2022,3,163.8
+market,Hong Kong,2022,4,148.9
+market,Hong Kong,2022,5,190.4
+market,Hong Kong,2022,6,144.1
+market,Hong Kong,2022,7,171.4
+market,Hong Kong,2022,8,113.4
+market,Hong Kong,2022,9,155.3
+market,Hong Kong,2022,10,163.7
+market,Hong Kong,2022,11,183.9
+market,Hong Kong,2022,12,147.4
+market,Hong Kong,2023,1,167.6
+market,Hong Kong,2023,2,213.5
+market,Hong Kong,2023,3,265.3
+market,Hong Kong,2023,4,169.4
+market,Hong Kong,2023,5,227.0
+market,Hong Kong,2023,6,215.6
+market,Hong Kong,2023,7,182.1
+market,Hong Kong,2023,8,148.9
+market,Hong Kong,2023,9,197.1
+market,Hong Kong,2023,10,190.0
+market,Hong Kong,2023,11,209.8
+market,Hong Kong,2023,12,170.0
+market,Hong Kong,2024,1,159.8
+market,Hong Kong,2024,2,173.2
+market,Hong Kong,2024,3,165.0
+market,Hong Kong,2024,4,169.7
+market,Hong Kong,2024,5,179.2
+market,Hong Kong,2024,6,165.3
+market,Hong Kong,2024,7,148.7
+market,Hong Kong,2024,8,132.6
+market,Hong Kong,2024,9,129.0
+market,Hong Kong,2024,10,162.0
+market,Hong Kong,2024,11,171.2
+market,Hong Kong,2024,12,159.1
+market,Hong Kong,2025,1,141.1
+market,Hong Kong,2025,2,154.5
+market,Hong Kong,2025,3,146.3
+market,Hong Kong,2025,4,131.1
+market,Hong Kong,2025,5,156.7
+market,Hong Kong,2025,6,147.7
+market,Hong Kong,2025,7,153.0
+market,Hong Kong,2025,8,116.0
+market,Hong Kong,2025,9,155.8
+market,Hong Kong,2025,10,166.0
+market,Hong Kong,2025,11,176.2
+market,Hong Kong,2025,12,154.1
+market,Hong Kong,2026,1,144.7
+market,Hong Kong,2026,2,146.4
+market,Hong Kong,2026,3,147.1
+market,Hong Kong,2026,4,148.2
+market,Hong Kong,2026,5,161.8
+market,Hong Kong,2026,6,157.8
+market,Hong Kong,2026,7,153.7
+market,Hong Kong,2026,8,117.6
+market,Hong Kong,2026,9,158.5
+market,Hong Kong,2026,10,176.7
+market,Hong Kong,2026,11,216.4
+market,Italy,2013,1,79.5
+market,Italy,2013,2,81.1
+market,Italy,2013,3,86.6
+market,Italy,2013,4,101.5
+market,Italy,2013,5,123.4
+market,Italy,2013,6,104.7
+market,Italy,2013,7,136.1
+market,Italy,2013,8,63.6
+market,Italy,2013,9,108.0
+market,Italy,2013,10,121.0
+market,Italy,2013,11,129.1
+market,Italy,2013,12,94.9
+market,Italy,2014,1,72.4
+market,Italy,2014,2,83.4
+market,Italy,2014,3,83.4
+market,Italy,2014,4,104.5
+market,Italy,2014,5,124.8
+market,Italy,2014,6,119.8
+market,Italy,2014,7,127.1
+market,Italy,2014,8,60.8
+market,Italy,2014,9,112.5
+market,Italy,2014,10,124.5
+market,Italy,2014,11,125.2
+market,Italy,2014,12,97.1
+market,Italy,2015,1,80.2
+market,Italy,2015,2,98.8
+market,Italy,2015,3,94.8
+market,Italy,2015,4,117.4
+market,Italy,2015,5,131.9
+market,Italy,2015,6,149.9
+market,Italy,2015,7,112.3
+market,Italy,2015,8,73.4
+market,Italy,2015,9,115.7
+market,Italy,2015,10,119.5
+market,Italy,2015,11,128.4
+market,Italy,2015,12,93.5
+market,Italy,2016,1,82.0
+market,Italy,2016,2,98.5
+market,Italy,2016,3,92.0
+market,Italy,2016,4,103.0
+market,Italy,2016,5,106.2
+market,Italy,2016,6,108.3
+market,Italy,2016,7,122.6
+market,Italy,2016,8,73.4
+market,Italy,2016,9,100.1
+market,Italy,2016,10,105.8
+market,Italy,2016,11,112.9
+market,Italy,2016,12,76.1
+market,Italy,2017,1,72.7
+market,Italy,2017,2,84.9
+market,Italy,2017,3,84.9
+market,Italy,2017,4,89.4
+market,Italy,2017,5,135.0
+market,Italy,2017,6,126.6
+market,Italy,2017,7,105.2
+market,Italy,2017,8,77.2
+market,Italy,2017,9,98.4
+market,Italy,2017,10,105.5
+market,Italy,2017,11,118.6
+market,Italy,2017,12,82.9
+market,Italy,2018,1,69.4
+market,Italy,2018,2,73.9
+market,Italy,2018,3,79.5
+market,Italy,2018,4,90.8
+market,Italy,2018,5,100.9
+market,Italy,2018,6,100.0
+market,Italy,2018,7,95.5
+market,Italy,2018,8,69.7
+market,Italy,2018,9,78.4
+market,Italy,2018,10,90.5
+market,Italy,2018,11,92.5
+market,Italy,2018,12,70.8
+market,Italy,2019,1,59.1
+market,Italy,2019,2,73.3
+market,Italy,2019,3,72.4
+market,Italy,2019,4,83.1
+market,Italy,2019,5,101.5
+market,Italy,2019,6,83.6
+market,Italy,2019,7,97.8
+market,Italy,2019,8,60.2
+market,Italy,2019,9,84.1
+market,Italy,2019,10,91.2
+market,Italy,2019,11,96.9
+market,Italy,2019,12,67.7
+market,Italy,2020,1,63.8
+market,Italy,2020,2,76.9
+market,Italy,2020,3,31.2
+market,Italy,2020,4,3.8
+market,Italy,2020,5,33.6
+market,Italy,2020,6,66.7
+market,Italy,2020,7,65.1
+market,Italy,2020,8,45.8
+market,Italy,2020,9,60.3
+market,Italy,2020,10,68.4
+market,Italy,2020,11,71.6
+market,Italy,2020,12,62.9
+market,Italy,2021,1,48.4
+market,Italy,2021,2,59.2
+market,Italy,2021,3,66.8
+market,Italy,2021,4,68.6
+market,Italy,2021,5,71.0
+market,Italy,2021,6,112.1
+market,Italy,2021,7,74.0
+market,Italy,2021,8,63.2
+market,Italy,2021,9,66.6
+market,Italy,2021,10,82.4
+market,Italy,2021,11,85.6
+market,Italy,2021,12,61.7
+market,Italy,2022,1,50.7
+market,Italy,2022,2,72.6
+market,Italy,2022,3,78.8
+market,Italy,2022,4,87.8
+market,Italy,2022,5,83.3
+market,Italy,2022,6,95.9
+market,Italy,2022,7,97.4
+market,Italy,2022,8,60.7
+market,Italy,2022,9,75.4
+market,Italy,2022,10,91.0
+market,Italy,2022,11,104.3
+market,Italy,2022,12,78.3
+market,Italy,2023,1,72.9
+market,Italy,2023,2,76.2
+market,Italy,2023,3,83.3
+market,Italy,2023,4,86.6
+market,Italy,2023,5,102.6
+market,Italy,2023,6,127.5
+market,Italy,2023,7,87.9
+market,Italy,2023,8,58.0
+market,Italy,2023,9,93.9
+market,Italy,2023,10,94.3
+market,Italy,2023,11,104.1
+market,Italy,2023,12,79.6
+market,Italy,2024,1,76.0
+market,Italy,2024,2,63.1
+market,Italy,2024,3,74.4
+market,Italy,2024,4,91.2
+market,Italy,2024,5,101.0
+market,Italy,2024,6,111.6
+market,Italy,2024,7,94.2
+market,Italy,2024,8,70.4
+market,Italy,2024,9,95.8
+market,Italy,2024,10,93.0
+market,Italy,2024,11,101.5
+market,Italy,2024,12,77.5
+market,Italy,2025,1,68.5
+market,Italy,2025,2,77.6
+market,Italy,2025,3,92.3
+market,Italy,2025,4,80.5
+market,Italy,2025,5,92.3
+market,Italy,2025,6,112.1
+market,Italy,2025,7,87.2
+market,Italy,2025,8,72.6
+market,Italy,2025,9,92.0
+market,Italy,2025,10,97.4
+market,Italy,2025,11,109.8
+market,Italy,2025,12,61.9
+market,Italy,2026,1,73.9
+market,Italy,2026,2,84.2
+market,Italy,2026,3,85.9
+market,Italy,2026,4,94.6
+market,Italy,2026,5,110.3
+market,Italy,2026,6,102.1
+market,Italy,2026,7,84.1
+market,Italy,2026,8,49.0
+market,Italy,2026,9,92.7
+market,Italy,2026,10,98.7
+market,Italy,2026,11,117.7
+market,Japan,2013,1,78.0
+market,Japan,2013,2,74.2
+market,Japan,2013,3,80.9
+market,Japan,2013,4,93.5
+market,Japan,2013,5,99.5
+market,Japan,2013,6,97.8
+market,Japan,2013,7,109.4
+market,Japan,2013,8,79.1
+market,Japan,2013,9,111.3
+market,Japan,2013,10,116.1
+market,Japan,2013,11,114.7
+market,Japan,2013,12,100.6
+market,Japan,2014,1,91.3
+market,Japan,2014,2,107.3
+market,Japan,2014,3,106.4
+market,Japan,2014,4,125.6
+market,Japan,2014,5,109.3
+market,Japan,2014,6,117.8
+market,Japan,2014,7,130.2
+market,Japan,2014,8,92.2
+market,Japan,2014,9,113.2
+market,Japan,2014,10,126.3
+market,Japan,2014,11,109.0
+market,Japan,2014,12,101.9
+market,Japan,2015,1,74.3
+market,Japan,2015,2,91.6
+market,Japan,2015,3,100.9
+market,Japan,2015,4,118.2
+market,Japan,2015,5,108.5
+market,Japan,2015,6,120.5
+market,Japan,2015,7,128.0
+market,Japan,2015,8,105.2
+market,Japan,2015,9,117.3
+market,Japan,2015,10,126.5
+market,Japan,2015,11,119.2
+market,Japan,2015,12,95.2
+market,Japan,2016,1,101.0
+market,Japan,2016,2,112.1
+market,Japan,2016,3,91.5
+market,Japan,2016,4,111.4
+market,Japan,2016,5,102.7
+market,Japan,2016,6,115.6
+market,Japan,2016,7,112.8
+market,Japan,2016,8,77.2
+market,Japan,2016,9,128.7
+market,Japan,2016,10,108.8
+market,Japan,2016,11,101.4
+market,Japan,2016,12,98.8
+market,Japan,2017,1,79.1
+market,Japan,2017,2,92.8
+market,Japan,2017,3,99.1
+market,Japan,2017,4,103.5
+market,Japan,2017,5,99.9
+market,Japan,2017,6,99.4
+market,Japan,2017,7,101.2
+market,Japan,2017,8,83.4
+market,Japan,2017,9,108.6
+market,Japan,2017,10,132.4
+market,Japan,2017,11,124.1
+market,Japan,2017,12,106.0
+market,Japan,2018,1,89.3
+market,Japan,2018,2,99.3
+market,Japan,2018,3,112.5
+market,Japan,2018,4,113.6
+market,Japan,2018,5,109.0
+market,Japan,2018,6,131.0
+market,Japan,2018,7,118.0
+market,Japan,2018,8,91.6
+market,Japan,2018,9,111.6
+market,Japan,2018,10,131.2
+market,Japan,2018,11,130.5
+market,Japan,2018,12,104.1
+market,Japan,2019,1,116.6
+market,Japan,2019,2,118.9
+market,Japan,2019,3,137.5
+market,Japan,2019,4,137.7
+market,Japan,2019,5,152.3
+market,Japan,2019,6,135.2
+market,Japan,2019,7,147.0
+market,Japan,2019,8,123.3
+market,Japan,2019,9,147.1
+market,Japan,2019,10,146.1
+market,Japan,2019,11,140.6
+market,Japan,2019,12,106.2
+market,Japan,2020,1,134.2
+market,Japan,2020,2,116.3
+market,Japan,2020,3,139.0
+market,Japan,2020,4,19.5
+market,Japan,2020,5,39.7
+market,Japan,2020,6,67.6
+market,Japan,2020,7,102.3
+market,Japan,2020,8,93.1
+market,Japan,2020,9,107.7
+market,Japan,2020,10,120.8
+market,Japan,2020,11,144.1
+market,Japan,2020,12,105.4
+market,Japan,2021,1,106.3
+market,Japan,2021,2,115.1
+market,Japan,2021,3,124.2
+market,Japan,2021,4,121.6
+market,Japan,2021,5,112.2
+market,Japan,2021,6,120.7
+market,Japan,2021,7,141.1
+market,Japan,2021,8,77.7
+market,Japan,2021,9,116.1
+market,Japan,2021,10,147.9
+market,Japan,2021,11,130.8
+market,Japan,2021,12,103.4
+market,Japan,2022,1,116.1
+market,Japan,2022,2,137.9
+market,Japan,2022,3,153.4
+market,Japan,2022,4,143.8
+market,Japan,2022,5,145.7
+market,Japan,2022,6,140.2
+market,Japan,2022,7,140.3
+market,Japan,2022,8,115.2
+market,Japan,2022,9,156.0
+market,Japan,2022,10,162.6
+market,Japan,2022,11,157.3
+market,Japan,2022,12,124.5
+market,Japan,2023,1,115.5
+market,Japan,2023,2,147.2
+market,Japan,2023,3,156.3
+market,Japan,2023,4,151.6
+market,Japan,2023,5,161.8
+market,Japan,2023,6,154.4
+market,Japan,2023,7,149.0
+market,Japan,2023,8,125.2
+market,Japan,2023,9,169.7
+market,Japan,2023,10,158.3
+market,Japan,2023,11,176.0
+market,Japan,2023,12,157.9
+market,Japan,2024,1,122.7
+market,Japan,2024,2,155.8
+market,Japan,2024,3,158.8
+market,Japan,2024,4,172.1
+market,Japan,2024,5,177.6
+market,Japan,2024,6,174.9
+market,Japan,2024,7,188.2
+market,Japan,2024,8,143.3
+market,Japan,2024,9,171.6
+market,Japan,2024,10,190.7
+market,Japan,2024,11,171.7
+market,Japan,2024,12,137.9
+market,Japan,2025,1,154.8
+market,Japan,2025,2,126.1
+market,Japan,2025,3,160.6
+market,Japan,2025,4,175.5
+market,Japan,2025,5,158.9
+market,Japan,2025,6,155.6
+market,Japan,2025,7,169.1
+market,Japan,2025,8,111.2
+market,Japan,2025,9,158.0
+market,Japan,2025,10,180.8
+market,Japan,2025,11,165.1
+market,Japan,2025,12,135.3
+market,Japan,2026,1,143.2
+market,Japan,2026,2,155.9
+market,Japan,2026,3,140.4
+market,Japan,2026,4,154.1
+market,Japan,2026,5,153.1
+market,Japan,2026,6,169.3
+market,Japan,2026,7,162.9
+market,Japan,2026,8,135.2
+market,Japan,2026,9,177.3
+market,Japan,2026,10,177.1
+market,Japan,2026,11,180.1
+market,Singapore,2013,1,84.1
+market,Singapore,2013,2,85.4
+market,Singapore,2013,3,85.0
+market,Singapore,2013,4,98.1
+market,Singapore,2013,5,84.1
+market,Singapore,2013,6,89.7
+market,Singapore,2013,7,108.3
+market,Singapore,2013,8,82.4
+market,Singapore,2013,9,89.4
+market,Singapore,2013,10,118.8
+market,Singapore,2013,11,112.8
+market,Singapore,2013,12,97.4
+market,Singapore,2014,1,82.6
+market,Singapore,2014,2,80.8
+market,Singapore,2014,3,80.0
+market,Singapore,2014,4,94.9
+market,Singapore,2014,5,92.1
+market,Singapore,2014,6,85.5
+market,Singapore,2014,7,105.0
+market,Singapore,2014,8,78.0
+market,Singapore,2014,9,105.0
+market,Singapore,2014,10,108.4
+market,Singapore,2014,11,113.2
+market,Singapore,2014,12,94.5
+market,Singapore,2015,1,91.5
+market,Singapore,2015,2,86.0
+market,Singapore,2015,3,101.4
+market,Singapore,2015,4,97.6
+market,Singapore,2015,5,85.7
+market,Singapore,2015,6,94.9
+market,Singapore,2015,7,97.9
+market,Singapore,2015,8,69.7
+market,Singapore,2015,9,89.6
+market,Singapore,2015,10,106.5
+market,Singapore,2015,11,107.4
+market,Singapore,2015,12,102.6
+market,Singapore,2016,1,70.8
+market,Singapore,2016,2,81.8
+market,Singapore,2016,3,83.7
+market,Singapore,2016,4,85.2
+market,Singapore,2016,5,83.3
+market,Singapore,2016,6,80.7
+market,Singapore,2016,7,83.7
+market,Singapore,2016,8,75.6
+market,Singapore,2016,9,94.5
+market,Singapore,2016,10,78.8
+market,Singapore,2016,11,102.0
+market,Singapore,2016,12,92.6
+market,Singapore,2017,1,69.0
+market,Singapore,2017,2,80.0
+market,Singapore,2017,3,82.9
+market,Singapore,2017,4,77.3
+market,Singapore,2017,5,88.7
+market,Singapore,2017,6,89.6
+market,Singapore,2017,7,86.9
+market,Singapore,2017,8,71.1
+market,Singapore,2017,9,179.2
+market,Singapore,2017,10,91.6
+market,Singapore,2017,11,101.5
+market,Singapore,2017,12,81.6
+market,Singapore,2018,1,82.0
+market,Singapore,2018,2,85.7
+market,Singapore,2018,3,89.9
+market,Singapore,2018,4,87.8
+market,Singapore,2018,5,90.3
+market,Singapore,2018,6,96.0
+market,Singapore,2018,7,95.1
+market,Singapore,2018,8,88.9
+market,Singapore,2018,9,90.9
+market,Singapore,2018,10,104.8
+market,Singapore,2018,11,111.6
+market,Singapore,2018,12,83.8
+market,Singapore,2019,1,87.4
+market,Singapore,2019,2,101.7
+market,Singapore,2019,3,95.8
+market,Singapore,2019,4,104.4
+market,Singapore,2019,5,112.7
+market,Singapore,2019,6,97.6
+market,Singapore,2019,7,112.6
+market,Singapore,2019,8,88.5
+market,Singapore,2019,9,109.5
+market,Singapore,2019,10,109.5
+market,Singapore,2019,11,144.6
+market,Singapore,2019,12,104.9
+market,Singapore,2020,1,107.6
+market,Singapore,2020,2,102.9
+market,Singapore,2020,3,90.5
+market,Singapore,2020,4,8.1
+market,Singapore,2020,5,28.4
+market,Singapore,2020,6,71.8
+market,Singapore,2020,7,80.6
+market,Singapore,2020,8,62.3
+market,Singapore,2020,9,82.6
+market,Singapore,2020,10,104.2
+market,Singapore,2020,11,98.8
+market,Singapore,2020,12,98.0
+market,Singapore,2021,1,106.0
+market,Singapore,2021,2,84.9
+market,Singapore,2021,3,110.1
+market,Singapore,2021,4,106.2
+market,Singapore,2021,5,108.5
+market,Singapore,2021,6,112.5
+market,Singapore,2021,7,108.8
+market,Singapore,2021,8,78.3
+market,Singapore,2021,9,106.1
+market,Singapore,2021,10,122.1
+market,Singapore,2021,11,121.6
+market,Singapore,2021,12,111.7
+market,Singapore,2022,1,93.1
+market,Singapore,2022,2,121.9
+market,Singapore,2022,3,131.7
+market,Singapore,2022,4,137.9
+market,Singapore,2022,5,138.1
+market,Singapore,2022,6,140.2
+market,Singapore,2022,7,140.5
+market,Singapore,2022,8,107.4
+market,Singapore,2022,9,147.5
+market,Singapore,2022,10,157.6
+market,Singapore,2022,11,157.0
+market,Singapore,2022,12,142.5
+market,Singapore,2023,1,111.5
+market,Singapore,2023,2,143.1
+market,Singapore,2023,3,156.9
+market,Singapore,2023,4,129.3
+market,Singapore,2023,5,135.7
+market,Singapore,2023,6,158.0
+market,Singapore,2023,7,130.5
+market,Singapore,2023,8,114.1
+market,Singapore,2023,9,143.5
+market,Singapore,2023,10,142.1
+market,Singapore,2023,11,158.6
+market,Singapore,2023,12,131.9
+market,Singapore,2024,1,122.8
+market,Singapore,2024,2,147.8
+market,Singapore,2024,3,139.6
+market,Singapore,2024,4,145.5
+market,Singapore,2024,5,141.8
+market,Singapore,2024,6,141.0
+market,Singapore,2024,7,128.0
+market,Singapore,2024,8,124.7
+market,Singapore,2024,9,123.1
+market,Singapore,2024,10,143.7
+market,Singapore,2024,11,149.3
+market,Singapore,2024,12,113.5
+market,Singapore,2025,1,127.4
+market,Singapore,2025,2,129.0
+market,Singapore,2025,3,137.1
+market,Singapore,2025,4,132.1
+market,Singapore,2025,5,136.9
+market,Singapore,2025,6,144.6
+market,Singapore,2025,7,146.8
+market,Singapore,2025,8,106.9
+market,Singapore,2025,9,133.4
+market,Singapore,2025,10,153.3
+market,Singapore,2025,11,156.6
+market,Singapore,2025,12,128.3
+market,Singapore,2026,1,109.2
+market,Singapore,2026,2,135.7
+market,Singapore,2026,3,143.8
+market,Singapore,2026,4,154.9
+market,Singapore,2026,5,127.5
+market,Singapore,2026,6,154.4
+market,Singapore,2026,7,150.2
+market,Singapore,2026,8,116.1
+market,Singapore,2026,9,122.3
+market,Singapore,2026,10,131.2
+market,Singapore,2026,11,140.7
+market,UAE,2013,1,65.1
+market,UAE,2013,2,85.7
+market,UAE,2013,3,86.9
+market,UAE,2013,4,87.6
+market,UAE,2013,5,79.6
+market,UAE,2013,6,73.5
+market,UAE,2013,7,74.6
+market,UAE,2013,8,65.5
+market,UAE,2013,9,68.1
+market,UAE,2013,10,85.2
+market,UAE,2013,11,76.8
+market,UAE,2013,12,85.7
+market,UAE,2014,1,97.6
+market,UAE,2014,2,95.8
+market,UAE,2014,3,88.0
+market,UAE,2014,4,91.2
+market,UAE,2014,5,74.3
+market,UAE,2014,6,74.3
+market,UAE,2014,7,110.9
+market,UAE,2014,8,48.9
+market,UAE,2014,9,69.8
+market,UAE,2014,10,100.2
+market,UAE,2014,11,73.5
+market,UAE,2014,12,93.4
+market,UAE,2015,1,91.6
+market,UAE,2015,2,83.6
+market,UAE,2015,3,80.1
+market,UAE,2015,4,70.2
+market,UAE,2015,5,73.7
+market,UAE,2015,6,80.9
+market,UAE,2015,7,81.1
+market,UAE,2015,8,58.8
+market,UAE,2015,9,63.3
+market,UAE,2015,10,85.5
+market,UAE,2015,11,79.0
+market,UAE,2015,12,103.2
+market,UAE,2016,1,81.9
+market,UAE,2016,2,91.3
+market,UAE,2016,3,77.9
+market,UAE,2016,4,89.4
+market,UAE,2016,5,79.4
+market,UAE,2016,6,72.0
+market,UAE,2016,7,72.7
+market,UAE,2016,8,52.4
+market,UAE,2016,9,80.3
+market,UAE,2016,10,63.2
+market,UAE,2016,11,76.0
+market,UAE,2016,12,87.0
+market,UAE,2017,1,76.3
+market,UAE,2017,2,69.7
+market,UAE,2017,3,62.0
+market,UAE,2017,4,71.8
+market,UAE,2017,5,71.6
+market,UAE,2017,6,87.6
+market,UAE,2017,7,84.2
+market,UAE,2017,8,47.7
+market,UAE,2017,9,72.6
+market,UAE,2017,10,71.6
+market,UAE,2017,11,89.7
+market,UAE,2017,12,90.5
+market,UAE,2018,1,75.9
+market,UAE,2018,2,71.7
+market,UAE,2018,3,74.6
+market,UAE,2018,4,81.3
+market,UAE,2018,5,57.0
+market,UAE,2018,6,93.8
+market,UAE,2018,7,78.3
+market,UAE,2018,8,58.3
+market,UAE,2018,9,58.2
+market,UAE,2018,10,81.9
+market,UAE,2018,11,100.9
+market,UAE,2018,12,79.9
+market,UAE,2019,1,78.9
+market,UAE,2019,2,99.0
+market,UAE,2019,3,87.6
+market,UAE,2019,4,67.2
+market,UAE,2019,5,82.5
+market,UAE,2019,6,62.9
+market,UAE,2019,7,75.7
+market,UAE,2019,8,49.5
+market,UAE,2019,9,85.1
+market,UAE,2019,10,83.3
+market,UAE,2019,11,73.5
+market,UAE,2019,12,90.2
+market,UAE,2020,1,86.2
+market,UAE,2020,2,73.1
+market,UAE,2020,3,70.9
+market,UAE,2020,4,7.2
+market,UAE,2020,5,36.1
+market,UAE,2020,6,37.0
+market,UAE,2020,7,78.8
+market,UAE,2020,8,53.8
+market,UAE,2020,9,61.4
+market,UAE,2020,10,102.0
+market,UAE,2020,11,70.9
+market,UAE,2020,12,81.6
+market,UAE,2021,1,76.3
+market,UAE,2021,2,81.6
+market,UAE,2021,3,78.4
+market,UAE,2021,4,83.0
+market,UAE,2021,5,70.5
+market,UAE,2021,6,72.8
+market,UAE,2021,7,86.3
+market,UAE,2021,8,66.6
+market,UAE,2021,9,73.8
+market,UAE,2021,10,95.0
+market,UAE,2021,11,115.1
+market,UAE,2021,12,98.0
+market,UAE,2022,1,79.6
+market,UAE,2022,2,96.3
+market,UAE,2022,3,88.9
+market,UAE,2022,4,91.6
+market,UAE,2022,5,88.8
+market,UAE,2022,6,99.4
+market,UAE,2022,7,93.2
+market,UAE,2022,8,62.0
+market,UAE,2022,9,100.4
+market,UAE,2022,10,92.8
+market,UAE,2022,11,112.9
+market,UAE,2022,12,120.6
+market,UAE,2023,1,93.4
+market,UAE,2023,2,111.9
+market,UAE,2023,3,100.2
+market,UAE,2023,4,93.4
+market,UAE,2023,5,101.8
+market,UAE,2023,6,120.5
+market,UAE,2023,7,100.9
+market,UAE,2023,8,67.5
+market,UAE,2023,9,103.9
+market,UAE,2023,10,112.0
+market,UAE,2023,11,123.9
+market,UAE,2023,12,134.9
+market,UAE,2024,1,97.5
+market,UAE,2024,2,121.8
+market,UAE,2024,3,103.0
+market,UAE,2024,4,105.9
+market,UAE,2024,5,103.1
+market,UAE,2024,6,97.3
+market,UAE,2024,7,105.5
+market,UAE,2024,8,85.6
+market,UAE,2024,9,101.4
+market,UAE,2024,10,97.2
+market,UAE,2024,11,118.1
+market,UAE,2024,12,135.8
+market,UAE,2025,1,111.4
+market,UAE,2025,2,100.3
+market,UAE,2025,3,89.8
+market,UAE,2025,4,99.3
+market,UAE,2025,5,120.6
+market,UAE,2025,6,100.2
+market,UAE,2025,7,108.6
+market,UAE,2025,8,78.1
+market,UAE,2025,9,100.6
+market,UAE,2025,10,136.0
+market,UAE,2025,11,142.6
+market,UAE,2025,12,128.8
+market,UAE,2026,1,120.5
+market,UAE,2026,2,105.6
+market,UAE,2026,3,90.5
+market,UAE,2026,4,89.3
+market,UAE,2026,5,104.5
+market,UAE,2026,6,120.7
+market,UAE,2026,7,104.6
+market,UAE,2026,8,82.8
+market,UAE,2026,9,91.4
+market,UAE,2026,10,131.4
+market,UAE,2026,11,132.6
+market,USA,2013,1,145.6
+market,USA,2013,2,172.8
+market,USA,2013,3,202.1
+market,USA,2013,4,179.9
+market,USA,2013,5,196.7
+market,USA,2013,6,186.8
+market,USA,2013,7,200.9
+market,USA,2013,8,140.7
+market,USA,2013,9,208.3
+market,USA,2013,10,219.3
+market,USA,2013,11,214.2
+market,USA,2013,12,172.5
+market,USA,2014,1,178.9
+market,USA,2014,2,180.9
+market,USA,2014,3,178.2
+market,USA,2014,4,183.8
+market,USA,2014,5,203.5
+market,USA,2014,6,186.5
+market,USA,2014,7,199.2
+market,USA,2014,8,150.4
+market,USA,2014,9,225.4
+market,USA,2014,10,268.8
+market,USA,2014,11,250.9
+market,USA,2014,12,170.6
+market,USA,2015,1,183.5
+market,USA,2015,2,195.1
+market,USA,2015,3,218.2
+market,USA,2015,4,190.2
+market,USA,2015,5,175.8
+market,USA,2015,6,196.4
+market,USA,2015,7,209.3
+market,USA,2015,8,168.1
+market,USA,2015,9,185.1
+market,USA,2015,10,236.4
+market,USA,2015,11,239.6
+market,USA,2015,12,161.5
+market,USA,2016,1,158.4
+market,USA,2016,2,200.0
+market,USA,2016,3,146.9
+market,USA,2016,4,192.7
+market,USA,2016,5,172.8
+market,USA,2016,6,179.8
+market,USA,2016,7,178.6
+market,USA,2016,8,147.8
+market,USA,2016,9,193.8
+market,USA,2016,10,197.8
+market,USA,2016,11,197.6
+market,USA,2016,12,179.1
+market,USA,2017,1,166.3
+market,USA,2017,2,147.8
+market,USA,2017,3,170.0
+market,USA,2017,4,155.9
+market,USA,2017,5,170.7
+market,USA,2017,6,179.2
+market,USA,2017,7,181.1
+market,USA,2017,8,141.0
+market,USA,2017,9,192.9
+market,USA,2017,10,185.5
+market,USA,2017,11,196.7
+market,USA,2017,12,162.1
+market,USA,2018,1,163.2
+market,USA,2018,2,186.8
+market,USA,2018,3,177.0
+market,USA,2018,4,175.9
+market,USA,2018,5,188.2
+market,USA,2018,6,189.4
+market,USA,2018,7,180.7
+market,USA,2018,8,154.4
+market,USA,2018,9,187.3
+market,USA,2018,10,207.8
+market,USA,2018,11,232.2
+market,USA,2018,12,174.9
+market,USA,2019,1,178.7
+market,USA,2019,2,174.7
+market,USA,2019,3,187.5
+market,USA,2019,4,205.5
+market,USA,2019,5,208.3
+market,USA,2019,6,203.4
+market,USA,2019,7,191.8
+market,USA,2019,8,177.7
+market,USA,2019,9,214.8
+market,USA,2019,10,228.0
+market,USA,2019,11,247.1
+market,USA,2019,12,191.7
+market,USA,2020,1,206.0
+market,USA,2020,2,205.8
+market,USA,2020,3,226.8
+market,USA,2020,4,27.9
+market,USA,2020,5,43.3
+market,USA,2020,6,87.4
+market,USA,2020,7,190.6
+market,USA,2020,8,170.6
+market,USA,2020,9,185.2
+market,USA,2020,10,216.3
+market,USA,2020,11,240.3
+market,USA,2020,12,187.1
+market,USA,2021,1,183.5
+market,USA,2021,2,224.4
+market,USA,2021,3,256.2
+market,USA,2021,4,235.5
+market,USA,2021,5,242.8
+market,USA,2021,6,276.4
+market,USA,2021,7,285.0
+market,USA,2021,8,212.5
+market,USA,2021,9,276.1
+market,USA,2021,10,308.6
+market,USA,2021,11,301.1
+market,USA,2021,12,278.5
+market,USA,2022,1,252.3
+market,USA,2022,2,299.5
+market,USA,2022,3,337.9
+market,USA,2022,4,322.8
+market,USA,2022,5,327.4
+market,USA,2022,6,324.8
+market,USA,2022,7,323.1
+market,USA,2022,8,262.4
+market,USA,2022,9,368.1
+market,USA,2022,10,360.2
+market,USA,2022,11,400.6
+market,USA,2022,12,311.9
+market,USA,2023,1,319.0
+market,USA,2023,2,345.9
+market,USA,2023,3,364.2
+market,USA,2023,4,303.6
+market,USA,2023,5,360.8
+market,USA,2023,6,353.4
+market,USA,2023,7,343.4
+market,USA,2023,8,297.5
+market,USA,2023,9,344.6
+market,USA,2023,10,379.2
+market,USA,2023,11,401.9
+market,USA,2023,12,349.2
+market,USA,2024,1,325.9
+market,USA,2024,2,364.6
+market,USA,2024,3,356.4
+market,USA,2024,4,341.9
+market,USA,2024,5,358.9
+market,USA,2024,6,376.6
+market,USA,2024,7,382.4
+market,USA,2024,8,322.1
+market,USA,2024,9,354.8
+market,USA,2024,10,421.7
+market,USA,2024,11,421.3
+market,USA,2024,12,345.8
+market,USA,2025,1,379.0
+market,USA,2025,2,340.3
+market,USA,2025,3,405.2
+market,USA,2025,4,853.4
+market,USA,2025,5,268.6
+market,USA,2025,6,309.7
+market,USA,2025,7,554.5
+market,USA,2025,8,245.1
+market,USA,2025,9,157.7
+market,USA,2025,10,226.1
+market,USA,2025,11,201.3
+market,USA,2025,12,411.8
+market,USA,2026,1,325.9
+market,USA,2026,2,431.5
+market,USA,2026,3,398.9
+market,USA,2026,4,372.2
+market,USA,2026,5,301.5
+market,USA,2026,6,349.0
+market,USA,2026,7,701.5
+market,USA,2026,8,197.5
+market,USA,2026,9,292.4
+market,USA,2026,10,363.4
+market,USA,2026,11,430.3
+market,United Kingdom,2013,1,58.2
+market,United Kingdom,2013,2,68.7
+market,United Kingdom,2013,3,56.7
+market,United Kingdom,2013,4,88.1
+market,United Kingdom,2013,5,77.1
+market,United Kingdom,2013,6,85.1
+market,United Kingdom,2013,7,94.2
+market,United Kingdom,2013,8,66.8
+market,United Kingdom,2013,9,81.9
+market,United Kingdom,2013,10,102.8
+market,United Kingdom,2013,11,93.3
+market,United Kingdom,2013,12,79.1
+market,United Kingdom,2014,1,64.6
+market,United Kingdom,2014,2,62.2
+market,United Kingdom,2014,3,61.5
+market,United Kingdom,2014,4,78.1
+market,United Kingdom,2014,5,78.7
+market,United Kingdom,2014,6,90.6
+market,United Kingdom,2014,7,103.1
+market,United Kingdom,2014,8,65.0
+market,United Kingdom,2014,9,83.9
+market,United Kingdom,2014,10,99.2
+market,United Kingdom,2014,11,106.0
+market,United Kingdom,2014,12,82.1
+market,United Kingdom,2015,1,78.2
+market,United Kingdom,2015,2,96.4
+market,United Kingdom,2015,3,90.8
+market,United Kingdom,2015,4,81.2
+market,United Kingdom,2015,5,91.1
+market,United Kingdom,2015,6,122.5
+market,United Kingdom,2015,7,97.1
+market,United Kingdom,2015,8,77.1
+market,United Kingdom,2015,9,91.1
+market,United Kingdom,2015,10,110.9
+market,United Kingdom,2015,11,121.3
+market,United Kingdom,2015,12,105.3
+market,United Kingdom,2016,1,86.0
+market,United Kingdom,2016,2,93.2
+market,United Kingdom,2016,3,85.2
+market,United Kingdom,2016,4,84.5
+market,United Kingdom,2016,5,90.6
+market,United Kingdom,2016,6,91.6
+market,United Kingdom,2016,7,111.2
+market,United Kingdom,2016,8,95.2
+market,United Kingdom,2016,9,121.3
+market,United Kingdom,2016,10,120.8
+market,United Kingdom,2016,11,129.4
+market,United Kingdom,2016,12,97.4
+market,United Kingdom,2017,1,87.5
+market,United Kingdom,2017,2,96.0
+market,United Kingdom,2017,3,98.3
+market,United Kingdom,2017,4,110.0
+market,United Kingdom,2017,5,104.3
+market,United Kingdom,2017,6,124.4
+market,United Kingdom,2017,7,102.3
+market,United Kingdom,2017,8,101.8
+market,United Kingdom,2017,9,123.1
+market,United Kingdom,2017,10,122.4
+market,United Kingdom,2017,11,126.9
+market,United Kingdom,2017,12,93.1
+market,United Kingdom,2018,1,91.6
+market,United Kingdom,2018,2,79.9
+market,United Kingdom,2018,3,76.4
+market,United Kingdom,2018,4,93.9
+market,United Kingdom,2018,5,101.3
+market,United Kingdom,2018,6,109.9
+market,United Kingdom,2018,7,110.1
+market,United Kingdom,2018,8,102.4
+market,United Kingdom,2018,9,121.3
+market,United Kingdom,2018,10,128.5
+market,United Kingdom,2018,11,121.5
+market,United Kingdom,2018,12,95.9
+market,United Kingdom,2019,1,115.2
+market,United Kingdom,2019,2,126.5
+market,United Kingdom,2019,3,133.9
+market,United Kingdom,2019,4,100.7
+market,United Kingdom,2019,5,97.6
+market,United Kingdom,2019,6,123.9
+market,United Kingdom,2019,7,109.6
+market,United Kingdom,2019,8,98.0
+market,United Kingdom,2019,9,122.8
+market,United Kingdom,2019,10,145.2
+market,United Kingdom,2019,11,100.8
+market,United Kingdom,2019,12,91.9
+market,United Kingdom,2020,1,100.2
+market,United Kingdom,2020,2,103.3
+market,United Kingdom,2020,3,88.5
+market,United Kingdom,2020,4,3.6
+market,United Kingdom,2020,5,22.8
+market,United Kingdom,2020,6,68.7
+market,United Kingdom,2020,7,112.8
+market,United Kingdom,2020,8,86.1
+market,United Kingdom,2020,9,112.8
+market,United Kingdom,2020,10,134.2
+market,United Kingdom,2020,11,122.8
+market,United Kingdom,2020,12,75.7
+market,United Kingdom,2021,1,80.0
+market,United Kingdom,2021,2,96.1
+market,United Kingdom,2021,3,88.8
+market,United Kingdom,2021,4,102.1
+market,United Kingdom,2021,5,106.3
+market,United Kingdom,2021,6,117.2
+market,United Kingdom,2021,7,123.2
+market,United Kingdom,2021,8,100.9
+market,United Kingdom,2021,9,138.6
+market,United Kingdom,2021,10,141.9
+market,United Kingdom,2021,11,134.6
+market,United Kingdom,2021,12,104.4
+market,United Kingdom,2022,1,100.9
+market,United Kingdom,2022,2,120.0
+market,United Kingdom,2022,3,137.5
+market,United Kingdom,2022,4,123.8
+market,United Kingdom,2022,5,145.2
+market,United Kingdom,2022,6,150.9
+market,United Kingdom,2022,7,137.8
+market,United Kingdom,2022,8,112.3
+market,United Kingdom,2022,9,163.5
+market,United Kingdom,2022,10,147.0
+market,United Kingdom,2022,11,158.2
+market,United Kingdom,2022,12,123.6
+market,United Kingdom,2023,1,106.1
+market,United Kingdom,2023,2,134.6
+market,United Kingdom,2023,3,148.2
+market,United Kingdom,2023,4,135.9
+market,United Kingdom,2023,5,155.0
+market,United Kingdom,2023,6,159.4
+market,United Kingdom,2023,7,145.4
+market,United Kingdom,2023,8,137.0
+market,United Kingdom,2023,9,168.6
+market,United Kingdom,2023,10,160.2
+market,United Kingdom,2023,11,184.6
+market,United Kingdom,2023,12,108.9
+market,United Kingdom,2024,1,109.3
+market,United Kingdom,2024,2,131.9
+market,United Kingdom,2024,3,135.5
+market,United Kingdom,2024,4,142.3
+market,United Kingdom,2024,5,152.6
+market,United Kingdom,2024,6,156.0
+market,United Kingdom,2024,7,146.9
+market,United Kingdom,2024,8,141.8
+market,United Kingdom,2024,9,150.4
+market,United Kingdom,2024,10,164.8
+market,United Kingdom,2024,11,169.6
+market,United Kingdom,2024,12,115.3
+market,United Kingdom,2025,1,112.8
+market,United Kingdom,2025,2,129.4
+market,United Kingdom,2025,3,150.5
+market,United Kingdom,2025,4,144.5
+market,United Kingdom,2025,5,130.5
+market,United Kingdom,2025,6,155.9
+market,United Kingdom,2025,7,147.2
+market,United Kingdom,2025,8,112.8
+market,United Kingdom,2025,9,173.3
+market,United Kingdom,2025,10,153.1
+market,United Kingdom,2025,11,183.0
+market,United Kingdom,2025,12,126.0
+market,United Kingdom,2026,1,105.6
+market,United Kingdom,2026,2,142.3
+market,United Kingdom,2026,3,155.3
+market,United Kingdom,2026,4,130.5
+market,United Kingdom,2026,5,162.8
+market,United Kingdom,2026,6,174.6
+market,United Kingdom,2026,7,161.2
+market,United Kingdom,2026,8,164.7
+market,United Kingdom,2026,9,164.3
+market,United Kingdom,2026,10,163.1
+market,United Kingdom,2026,11,241.0
+market,World,2013,1,1481.6
+market,World,2013,2,1600.5
+market,World,2013,3,1653.3
+market,World,2013,4,1802.8
+market,World,2013,5,1848.1
+market,World,2013,6,1838.0
+market,World,2013,7,2039.6
+market,World,2013,8,1496.3
+market,World,2013,9,1910.5
+market,World,2013,10,2164.4
+market,World,2013,11,2155.1
+market,World,2013,12,1843.7
+market,World,2014,1,1582.3
+market,World,2014,2,1723.9
+market,World,2014,3,1648.7
+market,World,2014,4,1839.9
+market,World,2014,5,1881.9
+market,World,2014,6,1867.9
+market,World,2014,7,2096.0
+market,World,2014,8,1495.5
+market,World,2014,9,1968.4
+market,World,2014,10,2280.5
+market,World,2014,11,2068.4
+market,World,2014,12,1804.2
+market,World,2015,1,1650.7
+market,World,2015,2,1707.8
+market,World,2015,3,1756.1
+market,World,2015,4,1823.8
+market,World,2015,5,1718.7
+market,World,2015,6,1949.6
+market,World,2015,7,1912.0
+market,World,2015,8,1486.4
+market,World,2015,9,1817.6
+market,World,2015,10,2005.6
+market,World,2015,11,1966.7
+market,World,2015,12,1739.7
+market,World,2016,1,1527.9
+market,World,2016,2,1654.8
+market,World,2016,3,1475.3
+market,World,2016,4,1625.1
+market,World,2016,5,1562.4
+market,World,2016,6,1640.9
+market,World,2016,7,1643.3
+market,World,2016,8,1358.9
+market,World,2016,9,1705.6
+market,World,2016,10,1691.1
+market,World,2016,11,1859.5
+market,World,2016,12,1661.8
+market,World,2017,1,1438.5
+market,World,2017,2,1497.7
+market,World,2017,3,1590.6
+market,World,2017,4,1542.2
+market,World,2017,5,1708.4
+market,World,2017,6,1735.0
+market,World,2017,7,1704.1
+market,World,2017,8,1417.9
+market,World,2017,9,1775.0
+market,World,2017,10,1853.4
+market,World,2017,11,1983.1
+market,World,2017,12,1675.0
+market,World,2018,1,1619.9
+market,World,2018,2,1697.0
+market,World,2018,3,1668.8
+market,World,2018,4,1761.5
+market,World,2018,5,1828.4
+market,World,2018,6,1945.2
+market,World,2018,7,1817.6
+market,World,2018,8,1498.8
+market,World,2018,9,1652.5
+market,World,2018,10,1994.3
+market,World,2018,11,2065.3
+market,World,2018,12,1631.0
+market,World,2019,1,1631.9
+market,World,2019,2,1759.2
+market,World,2019,3,1741.1
+market,World,2019,4,1759.5
+market,World,2019,5,2039.9
+market,World,2019,6,1744.6
+market,World,2019,7,1902.9
+market,World,2019,8,1524.8
+market,World,2019,9,1823.4
+market,World,2019,10,2028.9
+market,World,2019,11,2001.2
+market,World,2019,12,1760.3
+market,World,2020,1,1789.9
+market,World,2020,2,1601.6
+market,World,2020,3,1362.9
+market,World,2020,4,328.6
+market,World,2020,5,655.3
+market,World,2020,6,1148.1
+market,World,2020,7,1585.8
+market,World,2020,8,1362.5
+market,World,2020,9,1613.5
+market,World,2020,10,1890.6
+market,World,2020,11,1942.2
+market,World,2020,12,1718.7
+market,World,2021,1,1595.7
+market,World,2021,2,1603.4
+market,World,2021,3,1872.2
+market,World,2021,4,1794.0
+market,World,2021,5,1799.9
+market,World,2021,6,1969.2
+market,World,2021,7,2048.9
+market,World,2021,8,1520.3
+market,World,2021,9,1881.2
+market,World,2021,10,2126.7
+market,World,2021,11,2177.1
+market,World,2021,12,1913.5
+market,World,2022,1,1708.8
+market,World,2022,2,1996.5
+market,World,2022,3,2095.5
+market,World,2022,4,1929.1
+market,World,2022,5,2045.1
+market,World,2022,6,2145.2
+market,World,2022,7,2221.1
+market,World,2022,8,1747.9
+market,World,2022,9,2246.2
+market,World,2022,10,2273.2
+market,World,2022,11,2420.8
+market,World,2022,12,2029.8
+market,World,2023,1,1857.7
+market,World,2023,2,2240.8
+market,World,2023,3,2385.5
+market,World,2023,4,2055.1
+market,World,2023,5,2341.5
+market,World,2023,6,2451.3
+market,World,2023,7,2204.4
+market,World,2023,8,1824.4
+market,World,2023,9,2340.9
+market,World,2023,10,2395.6
+market,World,2023,11,2502.1
+market,World,2023,12,2149.0
+market,World,2024,1,1915.7
+market,World,2024,2,2160.2
+market,World,2024,3,2098.7
+market,World,2024,4,2156.0
+market,World,2024,5,2314.5
+market,World,2024,6,2279.5
+market,World,2024,7,2244.1
+market,World,2024,8,1963.3
+market,World,2024,9,2057.0
+market,World,2024,10,2345.5
+market,World,2024,11,2424.4
+market,World,2024,12,2034.3
+market,World,2025,1,1993.5
+market,World,2025,2,1985.3
+market,World,2025,3,2134.0
+market,World,2025,4,2553.8
+market,World,2025,5,2098.0
+market,World,2025,6,2151.3
+market,World,2025,7,2398.2
+market,World,2025,8,1640.3
+market,World,2025,9,1993.3
+market,World,2025,10,2250.7
+market,World,2025,11,2250.8
+market,World,2025,12,2109.6
+market,World,2026,1,1922.3
+market,World,2026,2,2166.3
+market,World,2026,3,2111.4
+market,World,2026,4,2127.2
+market,World,2026,5,2104.1
+market,World,2026,6,2390.9
+market,World,2026,7,2628.3
+market,World,2026,8,1788.1
+market,World,2026,9,2223.0
+market,World,2026,10,2454.4
+market,World,2026,11,2610.5
+region,Africa,2018,1,13.8
+region,Africa,2018,2,16.8
+region,Africa,2018,3,18.6
+region,Africa,2018,4,16.3
+region,Africa,2018,5,18.7
+region,Africa,2018,6,13.0
+region,Africa,2018,7,13.8
+region,Africa,2018,8,10.5
+region,Africa,2018,9,11.2
+region,Africa,2018,10,16.7
+region,Africa,2018,11,21.0
+region,Africa,2018,12,15.4
+region,Africa,2019,1,16.0
+region,Africa,2019,2,13.1
+region,Africa,2019,3,15.5
+region,Africa,2019,4,11.7
+region,Africa,2019,5,16.2
+region,Africa,2019,6,15.9
+region,Africa,2019,7,16.6
+region,Africa,2019,8,10.7
+region,Africa,2019,9,14.9
+region,Africa,2019,10,18.2
+region,Africa,2019,11,16.8
+region,Africa,2019,12,15.6
+region,Africa,2020,1,11.2
+region,Africa,2020,2,12.5
+region,Africa,2020,3,11.7
+region,Africa,2020,4,1.9
+region,Africa,2020,5,3.1
+region,Africa,2020,6,4.9
+region,Africa,2020,7,9.9
+region,Africa,2020,8,8.9
+region,Africa,2020,9,11.8
+region,Africa,2020,10,12.2
+region,Africa,2020,11,16.4
+region,Africa,2020,12,14.3
+region,Africa,2021,1,10.2
+region,Africa,2021,2,11.9
+region,Africa,2021,3,11.3
+region,Africa,2021,4,14.2
+region,Africa,2021,5,12.8
+region,Africa,2021,6,12.0
+region,Africa,2021,7,14.2
+region,Africa,2021,8,9.8
+region,Africa,2021,9,12.4
+region,Africa,2021,10,11.8
+region,Africa,2021,11,16.0
+region,Africa,2021,12,14.7
+region,Africa,2022,1,11.4
+region,Africa,2022,2,12.9
+region,Africa,2022,3,12.4
+region,Africa,2022,4,12.1
+region,Africa,2022,5,15.8
+region,Africa,2022,6,10.6
+region,Africa,2022,7,10.9
+region,Africa,2022,8,7.4
+region,Africa,2022,9,16.7
+region,Africa,2022,10,13.5
+region,Africa,2022,11,21.2
+region,Africa,2022,12,15.4
+region,Africa,2023,1,12.7
+region,Africa,2023,2,13.3
+region,Africa,2023,3,15.1
+region,Africa,2023,4,12.1
+region,Africa,2023,5,17.8
+region,Africa,2023,6,14.6
+region,Africa,2023,7,13.5
+region,Africa,2023,8,10.7
+region,Africa,2023,9,11.5
+region,Africa,2023,10,13.2
+region,Africa,2023,11,15.8
+region,Africa,2023,12,15.2
+region,Africa,2024,1,11.5
+region,Africa,2024,2,12.3
+region,Africa,2024,3,10.7
+region,Africa,2024,4,11.1
+region,Africa,2024,5,11.8
+region,Africa,2024,6,10.6
+region,Africa,2024,7,15.5
+region,Africa,2024,8,10.7
+region,Africa,2024,9,11.2
+region,Africa,2024,10,13.9
+region,Africa,2024,11,13.9
+region,Africa,2024,12,14.2
+region,Africa,2025,1,15.0
+region,Africa,2025,2,9.6
+region,Africa,2025,3,11.8
+region,Africa,2025,4,10.0
+region,Africa,2025,5,16.4
+region,Africa,2025,6,12.5
+region,Africa,2025,7,13.2
+region,Africa,2025,8,9.4
+region,Africa,2025,9,13.7
+region,Africa,2025,10,15.6
+region,Africa,2025,11,16.5
+region,Africa,2025,12,17.3
+region,Africa,2026,1,26.5
+region,Africa,2026,2,14.7
+region,Africa,2026,3,14.3
+region,Africa,2026,4,15.5
+region,Africa,2026,5,13.6
+region,Africa,2026,6,17.9
+region,Africa,2026,7,20.2
+region,Africa,2026,8,17.3
+region,Africa,2026,9,19.3
+region,Africa,2026,10,18.0
+region,Africa,2026,11,18.2
+region,America,2018,1,216.0
+region,America,2018,2,245.7
+region,America,2018,3,235.8
+region,America,2018,4,236.6
+region,America,2018,5,252.4
+region,America,2018,6,253.5
+region,America,2018,7,246.1
+region,America,2018,8,206.0
+region,America,2018,9,247.3
+region,America,2018,10,285.0
+region,America,2018,11,312.2
+region,America,2018,12,237.6
+region,America,2019,1,231.9
+region,America,2019,2,233.2
+region,America,2019,3,244.0
+region,America,2019,4,263.0
+region,America,2019,5,276.4
+region,America,2019,6,258.8
+region,America,2019,7,253.5
+region,America,2019,8,233.8
+region,America,2019,9,282.0
+region,America,2019,10,300.2
+region,America,2019,11,325.6
+region,America,2019,12,254.2
+region,America,2020,1,260.3
+region,America,2020,2,266.6
+region,America,2020,3,273.4
+region,America,2020,4,31.9
+region,America,2020,5,65.0
+region,America,2020,6,113.6
+region,America,2020,7,228.8
+region,America,2020,8,210.9
+region,America,2020,9,233.7
+region,America,2020,10,276.7
+region,America,2020,11,314.4
+region,America,2020,12,237.9
+region,America,2021,1,230.4
+region,America,2021,2,279.1
+region,America,2021,3,316.4
+region,America,2021,4,293.4
+region,America,2021,5,296.4
+region,America,2021,6,337.3
+region,America,2021,7,348.4
+region,America,2021,8,273.2
+region,America,2021,9,343.4
+region,America,2021,10,390.7
+region,America,2021,11,384.5
+region,America,2021,12,348.8
+region,America,2022,1,310.6
+region,America,2022,2,373.4
+region,America,2022,3,409.6
+region,America,2022,4,396.1
+region,America,2022,5,407.4
+region,America,2022,6,405.1
+region,America,2022,7,381.8
+region,America,2022,8,322.4
+region,America,2022,9,443.4
+region,America,2022,10,436.6
+region,America,2022,11,491.2
+region,America,2022,12,384.8
+region,America,2023,1,383.2
+region,America,2023,2,417.8
+region,America,2023,3,438.6
+region,America,2023,4,370.9
+region,America,2023,5,437.3
+region,America,2023,6,438.6
+region,America,2023,7,418.4
+region,America,2023,8,358.1
+region,America,2023,9,432.6
+region,America,2023,10,462.2
+region,America,2023,11,500.9
+region,America,2023,12,423.4
+region,America,2024,1,389.1
+region,America,2024,2,442.6
+region,America,2024,3,437.4
+region,America,2024,4,416.9
+region,America,2024,5,436.4
+region,America,2024,6,462.4
+region,America,2024,7,464.5
+region,America,2024,8,401.2
+region,America,2024,9,431.4
+region,America,2024,10,518.3
+region,America,2024,11,528.0
+region,America,2024,12,426.4
+region,America,2025,1,447.6
+region,America,2025,2,415.0
+region,America,2025,3,485.6
+region,America,2025,4,922.9
+region,America,2025,5,354.4
+region,America,2025,6,392.4
+region,America,2025,7,641.6
+region,America,2025,8,316.5
+region,America,2025,9,262.8
+region,America,2025,10,323.4
+region,America,2025,11,322.9
+region,America,2025,12,486.2
+region,America,2026,1,396.4
+region,America,2026,2,515.9
+region,America,2026,3,485.5
+region,America,2026,4,470.3
+region,America,2026,5,391.5
+region,America,2026,6,443.5
+region,America,2026,7,807.6
+region,America,2026,8,279.5
+region,America,2026,9,382.9
+region,America,2026,10,494.6
+region,America,2026,11,555.1
+region,Asia,2018,1,893.5
+region,Asia,2018,2,936.3
+region,Asia,2018,3,882.4
+region,Asia,2018,4,939.8
+region,Asia,2018,5,937.5
+region,Asia,2018,6,1016.4
+region,Asia,2018,7,951.6
+region,Asia,2018,8,782.4
+region,Asia,2018,9,845.8
+region,Asia,2018,10,1060.3
+region,Asia,2018,11,1088.5
+region,Asia,2018,12,870.6
+region,Asia,2019,1,893.7
+region,Asia,2019,2,982.5
+region,Asia,2019,3,940.5
+region,Asia,2019,4,935.4
+region,Asia,2019,5,1118.8
+region,Asia,2019,6,860.4
+region,Asia,2019,7,1026.1
+region,Asia,2019,8,792.0
+region,Asia,2019,9,942.1
+region,Asia,2019,10,1021.6
+region,Asia,2019,11,1027.0
+region,Asia,2019,12,957.1
+region,Asia,2020,1,951.8
+region,Asia,2020,2,776.7
+region,Asia,2020,3,741.3
+region,Asia,2020,4,232.3
+region,Asia,2020,5,371.0
+region,Asia,2020,6,618.5
+region,Asia,2020,7,835.7
+region,Asia,2020,8,735.4
+region,Asia,2020,9,887.6
+region,Asia,2020,10,1019.2
+region,Asia,2020,11,1032.3
+region,Asia,2020,12,982.0
+region,Asia,2021,1,931.3
+region,Asia,2021,2,839.0
+region,Asia,2021,3,1047.1
+region,Asia,2021,4,963.0
+region,Asia,2021,5,965.9
+region,Asia,2021,6,981.1
+region,Asia,2021,7,1065.0
+region,Asia,2021,8,758.5
+region,Asia,2021,9,920.4
+region,Asia,2021,10,1074.7
+region,Asia,2021,11,1072.1
+region,Asia,2021,12,991.5
+region,Asia,2022,1,879.9
+region,Asia,2022,2,1002.7
+region,Asia,2022,3,1046.6
+region,Asia,2022,4,907.2
+region,Asia,2022,5,931.3
+region,Asia,2022,6,1014.3
+region,Asia,2022,7,1152.5
+region,Asia,2022,8,881.6
+region,Asia,2022,9,1104.9
+region,Asia,2022,10,1097.6
+region,Asia,2022,11,1139.2
+region,Asia,2022,12,982.6
+region,Asia,2023,1,888.9
+region,Asia,2023,2,1161.1
+region,Asia,2023,3,1222.1
+region,Asia,2023,4,1019.8
+region,Asia,2023,5,1132.3
+region,Asia,2023,6,1190.0
+region,Asia,2023,7,1079.3
+region,Asia,2023,8,873.7
+region,Asia,2023,9,1162.0
+region,Asia,2023,10,1179.1
+region,Asia,2023,11,1165.1
+region,Asia,2023,12,1068.1
+region,Asia,2024,1,931.8
+region,Asia,2024,2,1076.5
+region,Asia,2024,3,1018.1
+region,Asia,2024,4,1035.8
+region,Asia,2024,5,1084.2
+region,Asia,2024,6,1025.8
+region,Asia,2024,7,1036.2
+region,Asia,2024,8,928.1
+region,Asia,2024,9,902.5
+region,Asia,2024,10,1063.3
+region,Asia,2024,11,1075.5
+region,Asia,2024,12,960.9
+region,Asia,2025,1,938.2
+region,Asia,2025,2,931.3
+region,Asia,2025,3,942.9
+region,Asia,2025,4,937.0
+region,Asia,2025,5,1003.0
+region,Asia,2025,6,970.4
+region,Asia,2025,7,1032.6
+region,Asia,2025,8,767.5
+region,Asia,2025,9,978.2
+region,Asia,2025,10,1136.1
+region,Asia,2025,11,1103.4
+region,Asia,2025,12,945.2
+region,Asia,2026,1,927.3
+region,Asia,2026,2,958.1
+region,Asia,2026,3,909.0
+region,Asia,2026,4,961.0
+region,Asia,2026,5,957.5
+region,Asia,2026,6,1065.2
+region,Asia,2026,7,1007.9
+region,Asia,2026,8,840.0
+region,Asia,2026,9,1018.9
+region,Asia,2026,10,1122.3
+region,Asia,2026,11,1120.0
+region,EU (excl. UK),2018,1,441.9
+region,EU (excl. UK),2018,2,440.7
+region,EU (excl. UK),2018,3,451.3
+region,EU (excl. UK),2018,4,520.0
+region,EU (excl. UK),2018,5,562.9
+region,EU (excl. UK),2018,6,602.4
+region,EU (excl. UK),2018,7,547.9
+region,EU (excl. UK),2018,8,445.1
+region,EU (excl. UK),2018,9,497.5
+region,EU (excl. UK),2018,10,572.3
+region,EU (excl. UK),2018,11,577.9
+region,EU (excl. UK),2018,12,459.2
+region,EU (excl. UK),2019,1,437.6
+region,EU (excl. UK),2019,2,477.7
+region,EU (excl. UK),2019,3,488.5
+region,EU (excl. UK),2019,4,497.1
+region,EU (excl. UK),2019,5,571.9
+region,EU (excl. UK),2019,6,556.2
+region,EU (excl. UK),2019,7,542.4
+region,EU (excl. UK),2019,8,433.0
+region,EU (excl. UK),2019,9,529.4
+region,EU (excl. UK),2019,10,614.9
+region,EU (excl. UK),2019,11,569.7
+region,EU (excl. UK),2019,12,470.4
+region,EU (excl. UK),2020,1,408.5
+region,EU (excl. UK),2020,2,384.7
+region,EU (excl. UK),2020,3,208.9
+region,EU (excl. UK),2020,4,51.1
+region,EU (excl. UK),2020,5,169.7
+region,EU (excl. UK),2020,6,302.0
+region,EU (excl. UK),2020,7,343.9
+region,EU (excl. UK),2020,8,276.7
+region,EU (excl. UK),2020,9,315.2
+region,EU (excl. UK),2020,10,363.7
+region,EU (excl. UK),2020,11,384.8
+region,EU (excl. UK),2020,12,331.9
+region,EU (excl. UK),2021,1,288.5
+region,EU (excl. UK),2021,2,308.1
+region,EU (excl. UK),2021,3,342.1
+region,EU (excl. UK),2021,4,360.1
+region,EU (excl. UK),2021,5,352.5
+region,EU (excl. UK),2021,6,438.5
+region,EU (excl. UK),2021,7,428.6
+region,EU (excl. UK),2021,8,318.0
+region,EU (excl. UK),2021,9,396.8
+region,EU (excl. UK),2021,10,426.5
+region,EU (excl. UK),2021,11,485.6
+region,EU (excl. UK),2021,12,373.1
+region,EU (excl. UK),2022,1,338.6
+region,EU (excl. UK),2022,2,406.3
+region,EU (excl. UK),2022,3,432.6
+region,EU (excl. UK),2022,4,437.1
+region,EU (excl. UK),2022,5,482.7
+region,EU (excl. UK),2022,6,497.9
+region,EU (excl. UK),2022,7,478.3
+region,EU (excl. UK),2022,8,366.0
+region,EU (excl. UK),2022,9,453.2
+region,EU (excl. UK),2022,10,504.4
+region,EU (excl. UK),2022,11,539.3
+region,EU (excl. UK),2022,12,450.6
+region,EU (excl. UK),2023,1,405.4
+region,EU (excl. UK),2023,2,449.4
+region,EU (excl. UK),2023,3,488.5
+region,EU (excl. UK),2023,4,452.8
+region,EU (excl. UK),2023,5,526.1
+region,EU (excl. UK),2023,6,571.9
+region,EU (excl. UK),2023,7,476.7
+region,EU (excl. UK),2023,8,381.9
+region,EU (excl. UK),2023,9,498.8
+region,EU (excl. UK),2023,10,507.6
+region,EU (excl. UK),2023,11,549.1
+region,EU (excl. UK),2023,12,463.0
+region,EU (excl. UK),2024,1,408.7
+region,EU (excl. UK),2024,2,431.7
+region,EU (excl. UK),2024,3,437.2
+region,EU (excl. UK),2024,4,484.6
+region,EU (excl. UK),2024,5,554.0
+region,EU (excl. UK),2024,6,550.1
+region,EU (excl. UK),2024,7,508.2
+region,EU (excl. UK),2024,8,415.8
+region,EU (excl. UK),2024,9,495.3
+region,EU (excl. UK),2024,10,499.3
+region,EU (excl. UK),2024,11,549.2
+region,EU (excl. UK),2024,12,442.1
+region,EU (excl. UK),2025,1,405.3
+region,EU (excl. UK),2025,2,442.7
+region,EU (excl. UK),2025,3,466.8
+region,EU (excl. UK),2025,4,469.3
+region,EU (excl. UK),2025,5,519.5
+region,EU (excl. UK),2025,6,544.1
+region,EU (excl. UK),2025,7,488.3
+region,EU (excl. UK),2025,8,366.4
+region,EU (excl. UK),2025,9,486.5
+region,EU (excl. UK),2025,10,527.4
+region,EU (excl. UK),2025,11,539.7
+region,EU (excl. UK),2025,12,453.8
+region,EU (excl. UK),2026,1,396.6
+region,EU (excl. UK),2026,2,463.7
+region,EU (excl. UK),2026,3,475.1
+region,EU (excl. UK),2026,4,476.2
+region,EU (excl. UK),2026,5,502.2
+region,EU (excl. UK),2026,6,606.7
+region,EU (excl. UK),2026,7,548.8
+region,EU (excl. UK),2026,8,412.4
+region,EU (excl. UK),2026,9,561.5
+region,EU (excl. UK),2026,10,575.9
+region,EU (excl. UK),2026,11,591.6
+region,Eastern Europe,2018,1,16.1
+region,Eastern Europe,2018,2,17.7
+region,Eastern Europe,2018,3,18.3
+region,Eastern Europe,2018,4,15.0
+region,Eastern Europe,2018,5,22.7
+region,Eastern Europe,2018,6,21.2
+region,Eastern Europe,2018,7,26.1
+region,Eastern Europe,2018,8,20.2
+region,Eastern Europe,2018,9,18.2
+region,Eastern Europe,2018,10,24.4
+region,Eastern Europe,2018,11,25.9
+region,Eastern Europe,2018,12,18.8
+region,Eastern Europe,2019,1,18.2
+region,Eastern Europe,2019,2,22.4
+region,Eastern Europe,2019,3,17.0
+region,Eastern Europe,2019,4,19.3
+region,Eastern Europe,2019,5,17.3
+region,Eastern Europe,2019,6,17.5
+region,Eastern Europe,2019,7,26.1
+region,Eastern Europe,2019,8,18.5
+region,Eastern Europe,2019,9,20.3
+region,Eastern Europe,2019,10,29.2
+region,Eastern Europe,2019,11,24.9
+region,Eastern Europe,2019,12,20.9
+region,Eastern Europe,2020,1,19.3
+region,Eastern Europe,2020,2,18.0
+region,Eastern Europe,2020,3,14.9
+region,Eastern Europe,2020,4,4.7
+region,Eastern Europe,2020,5,5.2
+region,Eastern Europe,2020,6,13.2
+region,Eastern Europe,2020,7,14.6
+region,Eastern Europe,2020,8,14.3
+region,Eastern Europe,2020,9,19.6
+region,Eastern Europe,2020,10,36.8
+region,Eastern Europe,2020,11,30.9
+region,Eastern Europe,2020,12,42.0
+region,Eastern Europe,2021,1,17.4
+region,Eastern Europe,2021,2,29.4
+region,Eastern Europe,2021,3,26.4
+region,Eastern Europe,2021,4,19.9
+region,Eastern Europe,2021,5,27.2
+region,Eastern Europe,2021,6,31.2
+region,Eastern Europe,2021,7,26.8
+region,Eastern Europe,2021,8,22.0
+region,Eastern Europe,2021,9,28.0
+region,Eastern Europe,2021,10,31.1
+region,Eastern Europe,2021,11,31.0
+region,Eastern Europe,2021,12,30.6
+region,Eastern Europe,2022,1,23.0
+region,Eastern Europe,2022,2,29.2
+region,Eastern Europe,2022,3,5.3
+region,Eastern Europe,2022,4,3.0
+region,Eastern Europe,2022,5,3.7
+region,Eastern Europe,2022,6,5.7
+region,Eastern Europe,2022,7,5.0
+region,Eastern Europe,2022,8,4.6
+region,Eastern Europe,2022,9,6.0
+region,Eastern Europe,2022,10,5.1
+region,Eastern Europe,2022,11,3.7
+region,Eastern Europe,2022,12,7.9
+region,Eastern Europe,2023,1,3.1
+region,Eastern Europe,2023,2,4.9
+region,Eastern Europe,2023,3,5.8
+region,Eastern Europe,2023,4,6.2
+region,Eastern Europe,2023,5,5.5
+region,Eastern Europe,2023,6,6.8
+region,Eastern Europe,2023,7,6.0
+region,Eastern Europe,2023,8,5.1
+region,Eastern Europe,2023,9,5.1
+region,Eastern Europe,2023,10,6.0
+region,Eastern Europe,2023,11,6.4
+region,Eastern Europe,2023,12,6.7
+region,Eastern Europe,2024,1,3.0
+region,Eastern Europe,2024,2,5.0
+region,Eastern Europe,2024,3,5.5
+region,Eastern Europe,2024,4,6.1
+region,Eastern Europe,2024,5,5.5
+region,Eastern Europe,2024,6,6.1
+region,Eastern Europe,2024,7,8.5
+region,Eastern Europe,2024,8,5.0
+region,Eastern Europe,2024,9,5.4
+region,Eastern Europe,2024,10,7.7
+region,Eastern Europe,2024,11,7.0
+region,Eastern Europe,2024,12,5.2
+region,Eastern Europe,2025,1,4.1
+region,Eastern Europe,2025,2,4.8
+region,Eastern Europe,2025,3,4.7
+region,Eastern Europe,2025,4,5.0
+region,Eastern Europe,2025,5,6.5
+region,Eastern Europe,2025,6,6.3
+region,Eastern Europe,2025,7,6.5
+region,Eastern Europe,2025,8,7.2
+region,Eastern Europe,2025,9,5.7
+region,Eastern Europe,2025,10,6.7
+region,Eastern Europe,2025,11,6.7
+region,Eastern Europe,2025,12,6.7
+region,Eastern Europe,2026,1,4.2
+region,Eastern Europe,2026,2,5.5
+region,Eastern Europe,2026,3,6.5
+region,Eastern Europe,2026,4,5.5
+region,Eastern Europe,2026,5,6.2
+region,Eastern Europe,2026,6,7.9
+region,Eastern Europe,2026,7,8.1
+region,Eastern Europe,2026,8,5.9
+region,Eastern Europe,2026,9,7.3
+region,Eastern Europe,2026,10,6.2
+region,Eastern Europe,2026,11,6.8
+region,Europe,2018,1,472.9
+region,Europe,2018,2,480.8
+region,Europe,2018,3,491.1
+region,Europe,2018,4,551.7
+region,Europe,2018,5,602.3
+region,Europe,2018,6,645.1
+region,Europe,2018,7,587.7
+region,Europe,2018,8,479.3
+region,Europe,2018,9,527.8
+region,Europe,2018,10,610.5
+region,Europe,2018,11,620.5
+region,Europe,2018,12,488.2
+region,Europe,2019,1,471.9
+region,Europe,2019,2,511.0
+region,Europe,2019,3,520.2
+region,Europe,2019,4,529.5
+region,Europe,2019,5,607.1
+region,Europe,2019,6,590.4
+region,Europe,2019,7,585.1
+region,Europe,2019,8,468.2
+region,Europe,2019,9,565.0
+region,Europe,2019,10,662.1
+region,Europe,2019,11,607.4
+region,Europe,2019,12,509.5
+region,Europe,2020,1,545.2
+region,Europe,2020,2,523.3
+region,Europe,2020,3,324.0
+region,Europe,2020,4,61.2
+region,Europe,2020,5,205.0
+region,Europe,2020,6,391.6
+region,Europe,2020,7,489.1
+region,Europe,2020,8,390.5
+region,Europe,2020,9,461.4
+region,Europe,2020,10,557.3
+region,Europe,2020,11,556.3
+region,Europe,2020,12,461.7
+region,Europe,2021,1,399.1
+region,Europe,2021,2,451.0
+region,Europe,2021,3,472.5
+region,Europe,2021,4,501.9
+region,Europe,2021,5,501.6
+region,Europe,2021,6,612.6
+region,Europe,2021,7,596.8
+region,Europe,2021,8,457.4
+region,Europe,2021,9,583.0
+region,Europe,2021,10,620.5
+region,Europe,2021,11,673.4
+region,Europe,2021,12,530.2
+region,Europe,2022,1,479.8
+region,Europe,2022,2,579.8
+region,Europe,2022,3,597.5
+region,Europe,2022,4,584.6
+region,Europe,2022,5,660.6
+region,Europe,2022,6,684.4
+region,Europe,2022,7,645.2
+region,Europe,2022,8,508.3
+region,Europe,2022,9,650.2
+region,Europe,2022,10,683.4
+region,Europe,2022,11,731.9
+region,Europe,2022,12,609.3
+region,Europe,2023,1,538.1
+region,Europe,2023,2,615.5
+region,Europe,2023,3,670.6
+region,Europe,2023,4,620.1
+region,Europe,2023,5,719.5
+region,Europe,2023,6,771.2
+region,Europe,2023,7,660.3
+region,Europe,2023,8,550.1
+region,Europe,2023,9,697.0
+region,Europe,2023,10,700.3
+region,Europe,2023,11,773.6
+region,Europe,2023,12,605.5
+region,Europe,2024,1,546.2
+region,Europe,2024,2,594.8
+region,Europe,2024,3,607.4
+region,Europe,2024,4,660.2
+region,Europe,2024,5,745.2
+region,Europe,2024,6,743.3
+region,Europe,2024,7,694.5
+region,Europe,2024,8,590.1
+region,Europe,2024,9,675.6
+region,Europe,2024,10,702.6
+region,Europe,2024,11,759.6
+region,Europe,2024,12,593.8
+region,Europe,2025,1,554.6
+region,Europe,2025,2,602.8
+region,Europe,2025,3,649.7
+region,Europe,2025,4,655.3
+region,Europe,2025,5,687.4
+region,Europe,2025,6,737.5
+region,Europe,2025,7,677.5
+region,Europe,2025,8,515.4
+region,Europe,2025,9,697.2
+region,Europe,2025,10,727.6
+region,Europe,2025,11,759.4
+region,Europe,2025,12,621.3
+region,Europe,2026,1,537.1
+region,Europe,2026,2,645.6
+region,Europe,2026,3,670.4
+region,Europe,2026,4,644.4
+region,Europe,2026,5,700.3
+region,Europe,2026,6,828.3
+region,Europe,2026,7,755.4
+region,Europe,2026,8,613.3
+region,Europe,2026,9,769.8
+region,Europe,2026,10,777.8
+region,Europe,2026,11,875.6
+region,Far East,2018,1,599.3
+region,Far East,2018,2,579.0
+region,Far East,2018,3,567.1
+region,Far East,2018,4,615.7
+region,Far East,2018,5,621.5
+region,Far East,2018,6,648.6
+region,Far East,2018,7,622.1
+region,Far East,2018,8,502.1
+region,Far East,2018,9,545.3
+region,Far East,2018,10,696.4
+region,Far East,2018,11,710.1
+region,Far East,2018,12,560.7
+region,Far East,2019,1,598.4
+region,Far East,2019,2,618.4
+region,Far East,2019,3,621.5
+region,Far East,2019,4,627.4
+region,Far East,2019,5,760.5
+region,Far East,2019,6,565.2
+region,Far East,2019,7,674.1
+region,Far East,2019,8,534.3
+region,Far East,2019,9,616.9
+region,Far East,2019,10,665.3
+region,Far East,2019,11,642.0
+region,Far East,2019,12,622.6
+region,Far East,2020,1,600.6
+region,Far East,2020,2,427.5
+region,Far East,2020,3,496.8
+region,Far East,2020,4,208.5
+region,Far East,2020,5,270.0
+region,Far East,2020,6,409.8
+region,Far East,2020,7,565.1
+region,Far East,2020,8,506.2
+region,Far East,2020,9,628.8
+region,Far East,2020,10,660.5
+region,Far East,2020,11,718.0
+region,Far East,2020,12,673.4
+region,Far East,2021,1,613.0
+region,Far East,2021,2,545.0
+region,Far East,2021,3,718.8
+region,Far East,2021,4,632.5
+region,Far East,2021,5,661.9
+region,Far East,2021,6,667.5
+region,Far East,2021,7,721.6
+region,Far East,2021,8,504.6
+region,Far East,2021,9,602.8
+region,Far East,2021,10,691.5
+region,Far East,2021,11,670.4
+region,Far East,2021,12,609.6
+region,Far East,2022,1,571.3
+region,Far East,2022,2,652.0
+region,Far East,2022,3,657.3
+region,Far East,2022,4,492.6
+region,Far East,2022,5,538.1
+region,Far East,2022,6,600.1
+region,Far East,2022,7,737.6
+region,Far East,2022,8,568.4
+region,Far East,2022,9,692.9
+region,Far East,2022,10,644.3
+region,Far East,2022,11,655.4
+region,Far East,2022,12,549.9
+region,Far East,2023,1,543.5
+region,Far East,2023,2,710.5
+region,Far East,2023,3,781.5
+region,Far East,2023,4,609.4
+region,Far East,2023,5,719.7
+region,Far East,2023,6,734.1
+region,Far East,2023,7,679.5
+region,Far East,2023,8,545.1
+region,Far East,2023,9,732.8
+region,Far East,2023,10,729.1
+region,Far East,2023,11,703.5
+region,Far East,2023,12,615.8
+region,Far East,2024,1,565.3
+region,Far East,2024,2,628.6
+region,Far East,2024,3,590.1
+region,Far East,2024,4,629.1
+region,Far East,2024,5,667.0
+region,Far East,2024,6,611.5
+region,Far East,2024,7,615.3
+region,Far East,2024,8,553.2
+region,Far East,2024,9,516.0
+region,Far East,2024,10,633.8
+region,Far East,2024,11,611.9
+region,Far East,2024,12,539.7
+region,Far East,2025,1,530.1
+region,Far East,2025,2,535.7
+region,Far East,2025,3,563.9
+region,Far East,2025,4,534.8
+region,Far East,2025,5,580.9
+region,Far East,2025,6,572.6
+region,Far East,2025,7,594.7
+region,Far East,2025,8,431.4
+region,Far East,2025,9,561.8
+region,Far East,2025,10,653.2
+region,Far East,2025,11,604.8
+region,Far East,2025,12,524.4
+region,Far East,2026,1,535.5
+region,Far East,2026,2,537.0
+region,Far East,2026,3,541.2
+region,Far East,2026,4,549.5
+region,Far East,2026,5,553.6
+region,Far East,2026,6,594.7
+region,Far East,2026,7,565.4
+region,Far East,2026,8,479.0
+region,Far East,2026,9,576.6
+region,Far East,2026,10,662.0
+region,Far East,2026,11,630.2
+region,Middle East,2018,1,159.6
+region,Middle East,2018,2,209.9
+region,Middle East,2018,3,165.2
+region,Middle East,2018,4,178.2
+region,Middle East,2018,5,163.9
+region,Middle East,2018,6,203.8
+region,Middle East,2018,7,172.5
+region,Middle East,2018,8,139.6
+region,Middle East,2018,9,147.5
+region,Middle East,2018,10,193.0
+region,Middle East,2018,11,203.1
+region,Middle East,2018,12,175.6
+region,Middle East,2019,1,159.4
+region,Middle East,2019,2,208.5
+region,Middle East,2019,3,166.4
+region,Middle East,2019,4,153.5
+region,Middle East,2019,5,189.9
+region,Middle East,2019,6,145.8
+region,Middle East,2019,7,177.5
+region,Middle East,2019,8,122.8
+region,Middle East,2019,9,161.6
+region,Middle East,2019,10,184.7
+region,Middle East,2019,11,179.5
+region,Middle East,2019,12,181.6
+region,Middle East,2020,1,189.6
+region,Middle East,2020,2,195.6
+region,Middle East,2020,3,120.5
+region,Middle East,2020,4,11.3
+region,Middle East,2020,5,61.2
+region,Middle East,2020,6,113.1
+region,Middle East,2020,7,154.0
+region,Middle East,2020,8,136.4
+region,Middle East,2020,9,134.8
+region,Middle East,2020,10,208.0
+region,Middle East,2020,11,161.8
+region,Middle East,2020,12,166.7
+region,Middle East,2021,1,164.5
+region,Middle East,2021,2,165.4
+region,Middle East,2021,3,164.0
+region,Middle East,2021,4,174.7
+region,Middle East,2021,5,151.7
+region,Middle East,2021,6,161.3
+region,Middle East,2021,7,186.0
+region,Middle East,2021,8,135.2
+region,Middle East,2021,9,161.0
+region,Middle East,2021,10,197.4
+region,Middle East,2021,11,221.4
+region,Middle East,2021,12,208.6
+region,Middle East,2022,1,167.1
+region,Middle East,2022,2,178.6
+region,Middle East,2022,3,196.0
+region,Middle East,2022,4,216.3
+region,Middle East,2022,5,184.9
+region,Middle East,2022,6,210.9
+region,Middle East,2022,7,205.2
+region,Middle East,2022,8,148.2
+region,Middle East,2022,9,195.5
+region,Middle East,2022,10,212.3
+region,Middle East,2022,11,249.8
+region,Middle East,2022,12,220.9
+region,Middle East,2023,1,173.2
+region,Middle East,2023,2,235.1
+region,Middle East,2023,3,205.1
+region,Middle East,2023,4,211.2
+region,Middle East,2023,5,209.9
+region,Middle East,2023,6,225.9
+region,Middle East,2023,7,202.5
+region,Middle East,2023,8,152.7
+region,Middle East,2023,9,210.7
+region,Middle East,2023,10,225.9
+region,Middle East,2023,11,225.3
+region,Middle East,2023,12,245.0
+region,Middle East,2024,1,190.8
+region,Middle East,2024,2,227.9
+region,Middle East,2024,3,213.4
+region,Middle East,2024,4,197.5
+region,Middle East,2024,5,208.1
+region,Middle East,2024,6,208.3
+region,Middle East,2024,7,219.5
+region,Middle East,2024,8,176.1
+region,Middle East,2024,9,195.7
+region,Middle East,2024,10,203.8
+region,Middle East,2024,11,232.5
+region,Middle East,2024,12,242.8
+region,Middle East,2025,1,223.1
+region,Middle East,2025,2,202.2
+region,Middle East,2025,3,184.9
+region,Middle East,2025,4,206.8
+region,Middle East,2025,5,218.9
+region,Middle East,2025,6,189.7
+region,Middle East,2025,7,223.8
+region,Middle East,2025,8,171.9
+region,Middle East,2025,9,206.7
+region,Middle East,2025,10,251.1
+region,Middle East,2025,11,264.8
+region,Middle East,2025,12,224.9
+region,Middle East,2026,1,218.6
+region,Middle East,2026,2,214.5
+region,Middle East,2026,3,146.3
+region,Middle East,2026,4,184.1
+region,Middle East,2026,5,204.4
+region,Middle East,2026,6,234.8
+region,Middle East,2026,7,209.5
+region,Middle East,2026,8,161.5
+region,Middle East,2026,9,228.8
+region,Middle East,2026,10,224.1
+region,Middle East,2026,11,257.2
+region,North America,2018,1,175.8
+region,North America,2018,2,200.4
+region,North America,2018,3,192.0
+region,North America,2018,4,190.3
+region,North America,2018,5,205.7
+region,North America,2018,6,204.4
+region,North America,2018,7,194.8
+region,North America,2018,8,167.7
+region,North America,2018,9,201.4
+region,North America,2018,10,223.8
+region,North America,2018,11,249.5
+region,North America,2018,12,189.2
+region,North America,2019,1,192.6
+region,North America,2019,2,189.5
+region,North America,2019,3,200.7
+region,North America,2019,4,221.8
+region,North America,2019,5,225.5
+region,North America,2019,6,217.9
+region,North America,2019,7,207.8
+region,North America,2019,8,193.2
+region,North America,2019,9,232.7
+region,North America,2019,10,245.7
+region,North America,2019,11,267.7
+region,North America,2019,12,208.6
+region,North America,2020,1,221.4
+region,North America,2020,2,221.3
+region,North America,2020,3,240.8
+region,North America,2020,4,28.9
+region,North America,2020,5,51.6
+region,North America,2020,6,95.6
+region,North America,2020,7,204.7
+region,North America,2020,8,185.2
+region,North America,2020,9,202.1
+region,North America,2020,10,234.6
+region,North America,2020,11,262.4
+region,North America,2020,12,198.1
+region,North America,2021,1,200.3
+region,North America,2021,2,238.7
+region,North America,2021,3,272.8
+region,North America,2021,4,252.0
+region,North America,2021,5,258.7
+region,North America,2021,6,291.8
+region,North America,2021,7,304.2
+region,North America,2021,8,228.7
+region,North America,2021,9,294.1
+region,North America,2021,10,331.0
+region,North America,2021,11,323.6
+region,North America,2021,12,299.2
+region,North America,2022,1,271.1
+region,North America,2022,2,320.6
+region,North America,2022,3,357.4
+region,North America,2022,4,346.1
+region,North America,2022,5,350.4
+region,North America,2022,6,345.7
+region,North America,2022,7,346.9
+region,North America,2022,8,282.0
+region,North America,2022,9,392.3
+region,North America,2022,10,385.5
+region,North America,2022,11,424.7
+region,North America,2022,12,332.2
+region,North America,2023,1,341.3
+region,North America,2023,2,369.5
+region,North America,2023,3,388.6
+region,North America,2023,4,326.3
+region,North America,2023,5,384.4
+region,North America,2023,6,380.3
+region,North America,2023,7,368.5
+region,North America,2023,8,317.7
+region,North America,2023,9,376.2
+region,North America,2023,10,406.1
+region,North America,2023,11,430.8
+region,North America,2023,12,370.9
+region,North America,2024,1,345.9
+region,North America,2024,2,386.7
+region,North America,2024,3,378.7
+region,North America,2024,4,365.8
+region,North America,2024,5,382.0
+region,North America,2024,6,399.5
+region,North America,2024,7,409.7
+region,North America,2024,8,348.8
+region,North America,2024,9,380.7
+region,North America,2024,10,450.3
+region,North America,2024,11,452.4
+region,North America,2024,12,368.0
+region,North America,2025,1,401.1
+region,North America,2025,2,361.7
+region,North America,2025,3,428.9
+region,North America,2025,4,876.3
+region,North America,2025,5,294.2
+region,North America,2025,6,335.0
+region,North America,2025,7,580.1
+region,North America,2025,8,267.1
+region,North America,2025,9,188.2
+region,North America,2025,10,257.8
+region,North America,2025,11,237.9
+region,North America,2025,12,433.3
+region,North America,2026,1,345.9
+region,North America,2026,2,454.6
+region,North America,2026,3,421.6
+region,North America,2026,4,397.2
+region,North America,2026,5,327.2
+region,North America,2026,6,379.5
+region,North America,2026,7,730.5
+region,North America,2026,8,227.9
+region,North America,2026,9,316.9
+region,North America,2026,10,398.9
+region,North America,2026,11,468.3
+region,Oceania,2018,1,23.8
+region,Oceania,2018,2,17.4
+region,Oceania,2018,3,40.9
+region,Oceania,2018,4,17.1
+region,Oceania,2018,5,17.5
+region,Oceania,2018,6,17.2
+region,Oceania,2018,7,18.4
+region,Oceania,2018,8,20.7
+region,Oceania,2018,9,20.4
+region,Oceania,2018,10,21.9
+region,Oceania,2018,11,23.0
+region,Oceania,2018,12,19.1
+region,Oceania,2019,1,18.5
+region,Oceania,2019,2,19.3
+region,Oceania,2019,3,21.0
+region,Oceania,2019,4,19.9
+region,Oceania,2019,5,21.3
+region,Oceania,2019,6,19.1
+region,Oceania,2019,7,21.6
+region,Oceania,2019,8,20.1
+region,Oceania,2019,9,19.5
+region,Oceania,2019,10,26.8
+region,Oceania,2019,11,24.5
+region,Oceania,2019,12,23.9
+region,Oceania,2020,1,21.5
+region,Oceania,2020,2,22.6
+region,Oceania,2020,3,12.5
+region,Oceania,2020,4,1.4
+region,Oceania,2020,5,11.2
+region,Oceania,2020,6,19.5
+region,Oceania,2020,7,22.3
+region,Oceania,2020,8,16.9
+region,Oceania,2020,9,19.0
+region,Oceania,2020,10,25.3
+region,Oceania,2020,11,22.9
+region,Oceania,2020,12,22.7
+region,Oceania,2021,1,24.6
+region,Oceania,2021,2,22.4
+region,Oceania,2021,3,25.0
+region,Oceania,2021,4,21.5
+region,Oceania,2021,5,23.2
+region,Oceania,2021,6,26.3
+region,Oceania,2021,7,24.5
+region,Oceania,2021,8,21.4
+region,Oceania,2021,9,21.9
+region,Oceania,2021,10,29.0
+region,Oceania,2021,11,31.1
+region,Oceania,2021,12,28.3
+region,Oceania,2022,1,27.0
+region,Oceania,2022,2,27.8
+region,Oceania,2022,3,29.4
+region,Oceania,2022,4,29.1
+region,Oceania,2022,5,30.0
+region,Oceania,2022,6,30.8
+region,Oceania,2022,7,30.7
+region,Oceania,2022,8,28.2
+region,Oceania,2022,9,30.9
+region,Oceania,2022,10,42.1
+region,Oceania,2022,11,37.3
+region,Oceania,2022,12,37.6
+region,Oceania,2023,1,34.9
+region,Oceania,2023,2,33.0
+region,Oceania,2023,3,39.1
+region,Oceania,2023,4,32.2
+region,Oceania,2023,5,34.7
+region,Oceania,2023,6,36.8
+region,Oceania,2023,7,33.0
+region,Oceania,2023,8,31.8
+region,Oceania,2023,9,37.8
+region,Oceania,2023,10,40.8
+region,Oceania,2023,11,46.7
+region,Oceania,2023,12,36.8
+region,Oceania,2024,1,37.1
+region,Oceania,2024,2,33.9
+region,Oceania,2024,3,25.1
+region,Oceania,2024,4,31.9
+region,Oceania,2024,5,36.9
+region,Oceania,2024,6,37.4
+region,Oceania,2024,7,33.4
+region,Oceania,2024,8,33.1
+region,Oceania,2024,9,36.3
+region,Oceania,2024,10,47.4
+region,Oceania,2024,11,47.4
+region,Oceania,2024,12,39.1
+region,Oceania,2025,1,38.1
+region,Oceania,2025,2,26.6
+region,Oceania,2025,3,44.0
+region,Oceania,2025,4,28.6
+region,Oceania,2025,5,36.7
+region,Oceania,2025,6,38.6
+region,Oceania,2025,7,33.5
+region,Oceania,2025,8,31.4
+region,Oceania,2025,9,41.5
+region,Oceania,2025,10,48.0
+region,Oceania,2025,11,48.6
+region,Oceania,2025,12,39.6
+region,Oceania,2026,1,35.0
+region,Oceania,2026,2,32.0
+region,Oceania,2026,3,32.1
+region,Oceania,2026,4,36.0
+region,Oceania,2026,5,41.0
+region,Oceania,2026,6,36.1
+region,Oceania,2026,7,37.2
+region,Oceania,2026,8,38.0
+region,Oceania,2026,9,32.0
+region,Oceania,2026,10,41.7
+region,Oceania,2026,11,41.7
+region,Other Asian countries,2018,1,134.6
+region,Other Asian countries,2018,2,147.3
+region,Other Asian countries,2018,3,150.2
+region,Other Asian countries,2018,4,145.9
+region,Other Asian countries,2018,5,152.0
+region,Other Asian countries,2018,6,164.0
+region,Other Asian countries,2018,7,157.1
+region,Other Asian countries,2018,8,140.7
+region,Other Asian countries,2018,9,152.9
+region,Other Asian countries,2018,10,170.9
+region,Other Asian countries,2018,11,175.4
+region,Other Asian countries,2018,12,134.3
+region,Other Asian countries,2019,1,135.9
+region,Other Asian countries,2019,2,155.6
+region,Other Asian countries,2019,3,152.5
+region,Other Asian countries,2019,4,154.5
+region,Other Asian countries,2019,5,168.5
+region,Other Asian countries,2019,6,149.5
+region,Other Asian countries,2019,7,174.6
+region,Other Asian countries,2019,8,134.8
+region,Other Asian countries,2019,9,163.6
+region,Other Asian countries,2019,10,171.6
+region,Other Asian countries,2019,11,205.5
+region,Other Asian countries,2019,12,152.9
+region,Other Asian countries,2020,1,161.5
+region,Other Asian countries,2020,2,153.6
+region,Other Asian countries,2020,3,124.0
+region,Other Asian countries,2020,4,12.5
+region,Other Asian countries,2020,5,39.8
+region,Other Asian countries,2020,6,95.6
+region,Other Asian countries,2020,7,116.6
+region,Other Asian countries,2020,8,92.8
+region,Other Asian countries,2020,9,123.9
+region,Other Asian countries,2020,10,150.6
+region,Other Asian countries,2020,11,152.5
+region,Other Asian countries,2020,12,142.0
+region,Other Asian countries,2021,1,153.8
+region,Other Asian countries,2021,2,128.7
+region,Other Asian countries,2021,3,164.3
+region,Other Asian countries,2021,4,155.8
+region,Other Asian countries,2021,5,152.3
+region,Other Asian countries,2021,6,152.3
+region,Other Asian countries,2021,7,157.4
+region,Other Asian countries,2021,8,118.7
+region,Other Asian countries,2021,9,156.6
+region,Other Asian countries,2021,10,185.7
+region,Other Asian countries,2021,11,180.3
+region,Other Asian countries,2021,12,173.3
+region,Other Asian countries,2022,1,141.5
+region,Other Asian countries,2022,2,172.1
+region,Other Asian countries,2022,3,193.2
+region,Other Asian countries,2022,4,198.3
+region,Other Asian countries,2022,5,208.2
+region,Other Asian countries,2022,6,203.4
+region,Other Asian countries,2022,7,209.8
+region,Other Asian countries,2022,8,164.9
+region,Other Asian countries,2022,9,216.6
+region,Other Asian countries,2022,10,241.0
+region,Other Asian countries,2022,11,234.0
+region,Other Asian countries,2022,12,211.8
+region,Other Asian countries,2023,1,172.2
+region,Other Asian countries,2023,2,215.6
+region,Other Asian countries,2023,3,235.5
+region,Other Asian countries,2023,4,199.1
+region,Other Asian countries,2023,5,202.7
+region,Other Asian countries,2023,6,230.1
+region,Other Asian countries,2023,7,197.2
+region,Other Asian countries,2023,8,175.9
+region,Other Asian countries,2023,9,218.5
+region,Other Asian countries,2023,10,224.1
+region,Other Asian countries,2023,11,236.3
+region,Other Asian countries,2023,12,207.3
+region,Other Asian countries,2024,1,175.7
+region,Other Asian countries,2024,2,220.1
+region,Other Asian countries,2024,3,214.6
+region,Other Asian countries,2024,4,209.3
+region,Other Asian countries,2024,5,209.1
+region,Other Asian countries,2024,6,206.0
+region,Other Asian countries,2024,7,201.4
+region,Other Asian countries,2024,8,198.9
+region,Other Asian countries,2024,9,190.8
+region,Other Asian countries,2024,10,225.7
+region,Other Asian countries,2024,11,231.2
+region,Other Asian countries,2024,12,178.4
+region,Other Asian countries,2025,1,185.0
+region,Other Asian countries,2025,2,193.4
+region,Other Asian countries,2025,3,194.1
+region,Other Asian countries,2025,4,195.4
+region,Other Asian countries,2025,5,203.2
+region,Other Asian countries,2025,6,208.0
+region,Other Asian countries,2025,7,214.1
+region,Other Asian countries,2025,8,164.3
+region,Other Asian countries,2025,9,209.6
+region,Other Asian countries,2025,10,231.8
+region,Other Asian countries,2025,11,233.8
+region,Other Asian countries,2025,12,195.9
+region,Other Asian countries,2026,1,173.2
+region,Other Asian countries,2026,2,206.6
+region,Other Asian countries,2026,3,221.5
+region,Other Asian countries,2026,4,227.4
+region,Other Asian countries,2026,5,199.6
+region,Other Asian countries,2026,6,235.7
+region,Other Asian countries,2026,7,233.0
+region,Other Asian countries,2026,8,199.6
+region,Other Asian countries,2026,9,213.6
+region,Other Asian countries,2026,10,236.2
+region,Other Asian countries,2026,11,232.6
+region,Other European countries,2018,1,14.9
+region,Other European countries,2018,2,22.4
+region,Other European countries,2018,3,21.4
+region,Other European countries,2018,4,16.7
+region,Other European countries,2018,5,16.7
+region,Other European countries,2018,6,21.5
+region,Other European countries,2018,7,13.7
+region,Other European countries,2018,8,13.9
+region,Other European countries,2018,9,12.1
+region,Other European countries,2018,10,13.8
+region,Other European countries,2018,11,16.8
+region,Other European countries,2018,12,10.2
+region,Other European countries,2019,1,16.1
+region,Other European countries,2019,2,10.9
+region,Other European countries,2019,3,14.7
+region,Other European countries,2019,4,13.2
+region,Other European countries,2019,5,17.9
+region,Other European countries,2019,6,16.6
+region,Other European countries,2019,7,16.5
+region,Other European countries,2019,8,16.7
+region,Other European countries,2019,9,15.3
+region,Other European countries,2019,10,17.9
+region,Other European countries,2019,11,12.8
+region,Other European countries,2019,12,18.2
+region,Other European countries,2020,1,117.4
+region,Other European countries,2020,2,120.6
+region,Other European countries,2020,3,100.3
+region,Other European countries,2020,4,5.4
+region,Other European countries,2020,5,30.0
+region,Other European countries,2020,6,76.3
+region,Other European countries,2020,7,130.6
+region,Other European countries,2020,8,99.5
+region,Other European countries,2020,9,126.6
+region,Other European countries,2020,10,156.9
+region,Other European countries,2020,11,140.7
+region,Other European countries,2020,12,87.8
+region,Other European countries,2021,1,93.2
+region,Other European countries,2021,2,113.5
+region,Other European countries,2021,3,104.0
+region,Other European countries,2021,4,122.0
+region,Other European countries,2021,5,121.9
+region,Other European countries,2021,6,142.9
+region,Other European countries,2021,7,141.4
+region,Other European countries,2021,8,117.4
+region,Other European countries,2021,9,158.2
+region,Other European countries,2021,10,162.9
+region,Other European countries,2021,11,156.8
+region,Other European countries,2021,12,126.5
+region,Other European countries,2022,1,118.2
+region,Other European countries,2022,2,144.3
+region,Other European countries,2022,3,159.5
+region,Other European countries,2022,4,144.5
+region,Other European countries,2022,5,174.2
+region,Other European countries,2022,6,180.7
+region,Other European countries,2022,7,162.0
+region,Other European countries,2022,8,137.7
+region,Other European countries,2022,9,191.0
+region,Other European countries,2022,10,173.8
+region,Other European countries,2022,11,189.0
+region,Other European countries,2022,12,150.8
+region,Other European countries,2023,1,129.6
+region,Other European countries,2023,2,161.1
+region,Other European countries,2023,3,176.3
+region,Other European countries,2023,4,161.1
+region,Other European countries,2023,5,187.8
+region,Other European countries,2023,6,192.5
+region,Other European countries,2023,7,177.6
+region,Other European countries,2023,8,163.0
+region,Other European countries,2023,9,193.1
+region,Other European countries,2023,10,186.7
+region,Other European countries,2023,11,218.1
+region,Other European countries,2023,12,135.8
+region,Other European countries,2024,1,134.5
+region,Other European countries,2024,2,158.1
+region,Other European countries,2024,3,164.6
+region,Other European countries,2024,4,169.5
+region,Other European countries,2024,5,185.8
+region,Other European countries,2024,6,187.1
+region,Other European countries,2024,7,177.8
+region,Other European countries,2024,8,169.4
+region,Other European countries,2024,9,174.9
+region,Other European countries,2024,10,195.6
+region,Other European countries,2024,11,203.4
+region,Other European countries,2024,12,146.4
+region,Other European countries,2025,1,145.2
+region,Other European countries,2025,2,155.2
+region,Other European countries,2025,3,178.1
+region,Other European countries,2025,4,181.0
+region,Other European countries,2025,5,161.5
+region,Other European countries,2025,6,187.1
+region,Other European countries,2025,7,182.6
+region,Other European countries,2025,8,141.8
+region,Other European countries,2025,9,205.0
+region,Other European countries,2025,10,193.4
+region,Other European countries,2025,11,212.9
+region,Other European countries,2025,12,160.8
+region,Other European countries,2026,1,136.2
+region,Other European countries,2026,2,176.4
+region,Other European countries,2026,3,188.8
+region,Other European countries,2026,4,162.7
+region,Other European countries,2026,5,191.9
+region,Other European countries,2026,6,213.6
+region,Other European countries,2026,7,198.5
+region,Other European countries,2026,8,195.0
+region,Other European countries,2026,9,201.0
+region,Other European countries,2026,10,195.8
+region,Other European countries,2026,11,277.1
+region,South America,2018,1,40.2
+region,South America,2018,2,45.2
+region,South America,2018,3,43.8
+region,South America,2018,4,46.2
+region,South America,2018,5,46.7
+region,South America,2018,6,49.0
+region,South America,2018,7,51.3
+region,South America,2018,8,38.2
+region,South America,2018,9,45.9
+region,South America,2018,10,61.2
+region,South America,2018,11,62.7
+region,South America,2018,12,48.4
+region,South America,2019,1,39.3
+region,South America,2019,2,43.7
+region,South America,2019,3,43.3
+region,South America,2019,4,41.2
+region,South America,2019,5,50.9
+region,South America,2019,6,40.9
+region,South America,2019,7,45.7
+region,South America,2019,8,40.6
+region,South America,2019,9,49.3
+region,South America,2019,10,54.4
+region,South America,2019,11,57.8
+region,South America,2019,12,45.6
+region,South America,2020,1,38.9
+region,South America,2020,2,45.3
+region,South America,2020,3,32.6
+region,South America,2020,4,3.0
+region,South America,2020,5,13.4
+region,South America,2020,6,18.0
+region,South America,2020,7,24.1
+region,South America,2020,8,25.7
+region,South America,2020,9,31.6
+region,South America,2020,10,42.1
+region,South America,2020,11,51.9
+region,South America,2020,12,39.8
+region,South America,2021,1,30.1
+region,South America,2021,2,40.3
+region,South America,2021,3,43.6
+region,South America,2021,4,41.4
+region,South America,2021,5,37.7
+region,South America,2021,6,45.5
+region,South America,2021,7,44.1
+region,South America,2021,8,44.4
+region,South America,2021,9,49.3
+region,South America,2021,10,59.7
+region,South America,2021,11,61.0
+region,South America,2021,12,49.7
+region,South America,2022,1,39.5
+region,South America,2022,2,52.7
+region,South America,2022,3,52.2
+region,South America,2022,4,50.0
+region,South America,2022,5,57.0
+region,South America,2022,6,59.4
+region,South America,2022,7,34.9
+region,South America,2022,8,40.4
+region,South America,2022,9,51.1
+region,South America,2022,10,51.2
+region,South America,2022,11,66.5
+region,South America,2022,12,52.6
+region,South America,2023,1,41.8
+region,South America,2023,2,48.3
+region,South America,2023,3,50.0
+region,South America,2023,4,44.6
+region,South America,2023,5,52.9
+region,South America,2023,6,58.3
+region,South America,2023,7,49.9
+region,South America,2023,8,40.4
+region,South America,2023,9,56.4
+region,South America,2023,10,56.1
+region,South America,2023,11,70.1
+region,South America,2023,12,52.5
+region,South America,2024,1,43.1
+region,South America,2024,2,55.8
+region,South America,2024,3,58.6
+region,South America,2024,4,51.1
+region,South America,2024,5,54.5
+region,South America,2024,6,62.9
+region,South America,2024,7,54.9
+region,South America,2024,8,52.4
+region,South America,2024,9,50.8
+region,South America,2024,10,68.0
+region,South America,2024,11,75.6
+region,South America,2024,12,58.4
+region,South America,2025,1,46.5
+region,South America,2025,2,53.3
+region,South America,2025,3,56.8
+region,South America,2025,4,46.6
+region,South America,2025,5,60.3
+region,South America,2025,6,57.4
+region,South America,2025,7,61.4
+region,South America,2025,8,49.4
+region,South America,2025,9,74.7
+region,South America,2025,10,65.6
+region,South America,2025,11,85.0
+region,South America,2025,12,52.8
+region,South America,2026,1,50.5
+region,South America,2026,2,61.2
+region,South America,2026,3,64.0
+region,South America,2026,4,73.1
+region,South America,2026,5,64.3
+region,South America,2026,6,64.0
+region,South America,2026,7,77.1
+region,South America,2026,8,51.6
+region,South America,2026,9,66.0
+region,South America,2026,10,95.6
+region,South America,2026,11,86.8
+region,World,2018,1,1619.9
+region,World,2018,2,1697.0
+region,World,2018,3,1668.8
+region,World,2018,4,1761.5
+region,World,2018,5,1828.4
+region,World,2018,6,1945.2
+region,World,2018,7,1817.6
+region,World,2018,8,1498.8
+region,World,2018,9,1652.5
+region,World,2018,10,1994.3
+region,World,2018,11,2065.3
+region,World,2018,12,1631.0
+region,World,2019,1,1631.9
+region,World,2019,2,1759.2
+region,World,2019,3,1741.1
+region,World,2019,4,1759.5
+region,World,2019,5,2039.9
+region,World,2019,6,1744.6
+region,World,2019,7,1902.9
+region,World,2019,8,1524.8
+region,World,2019,9,1823.4
+region,World,2019,10,2028.9
+region,World,2019,11,2001.2
+region,World,2019,12,1760.3
+region,World,2020,1,1789.9
+region,World,2020,2,1601.6
+region,World,2020,3,1362.9
+region,World,2020,4,328.6
+region,World,2020,5,655.3
+region,World,2020,6,1148.1
+region,World,2020,7,1585.8
+region,World,2020,8,1362.5
+region,World,2020,9,1613.5
+region,World,2020,10,1890.6
+region,World,2020,11,1942.2
+region,World,2020,12,1718.7
+region,World,2021,1,1595.7
+region,World,2021,2,1603.4
+region,World,2021,3,1872.2
+region,World,2021,4,1794.0
+region,World,2021,5,1799.9
+region,World,2021,6,1969.2
+region,World,2021,7,2048.9
+region,World,2021,8,1520.3
+region,World,2021,9,1881.2
+region,World,2021,10,2126.7
+region,World,2021,11,2177.1
+region,World,2021,12,1913.5
+region,World,2022,1,1708.8
+region,World,2022,2,1996.5
+region,World,2022,3,2095.5
+region,World,2022,4,1929.1
+region,World,2022,5,2045.1
+region,World,2022,6,2145.2
+region,World,2022,7,2221.1
+region,World,2022,8,1747.9
+region,World,2022,9,2246.2
+region,World,2022,10,2273.2
+region,World,2022,11,2420.8
+region,World,2022,12,2029.8
+region,World,2023,1,1857.7
+region,World,2023,2,2240.8
+region,World,2023,3,2385.5
+region,World,2023,4,2055.1
+region,World,2023,5,2341.5
+region,World,2023,6,2451.3
+region,World,2023,7,2204.4
+region,World,2023,8,1824.4
+region,World,2023,9,2340.9
+region,World,2023,10,2395.6
+region,World,2023,11,2502.1
+region,World,2023,12,2149.0
+region,World,2024,1,1915.7
+region,World,2024,2,2160.2
+region,World,2024,3,2098.7
+region,World,2024,4,2156.0
+region,World,2024,5,2314.5
+region,World,2024,6,2279.5
+region,World,2024,7,2244.1
+region,World,2024,8,1963.3
+region,World,2024,9,2057.0
+region,World,2024,10,2345.5
+region,World,2024,11,2424.4
+region,World,2024,12,2034.3
+region,World,2025,1,1993.5
+region,World,2025,2,1985.3
+region,World,2025,3,2134.0
+region,World,2025,4,2553.8
+region,World,2025,5,2098.0
+region,World,2025,6,2151.3
+region,World,2025,7,2398.2
+region,World,2025,8,1640.3
+region,World,2025,9,1993.3
+region,World,2025,10,2250.7
+region,World,2025,11,2250.8
+region,World,2025,12,2109.6
+region,World,2026,1,1922.3
+region,World,2026,2,2166.3
+region,World,2026,3,2111.4
+region,World,2026,4,2127.2
+region,World,2026,5,2104.1
+region,World,2026,6,2390.9
+region,World,2026,7,2628.3
+region,World,2026,8,1788.1
+region,World,2026,9,2223.0
+region,World,2026,10,2454.4
+region,World,2026,11,2610.5

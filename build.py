@@ -1,0 +1,121 @@
+"""Builds the page from the tables in data/, and the small files that the embedded charts read.
+
+  python3 build.py                 writes site/index.html, site/c/*.csv, sitemap, robots
+  python3 build.py --preview FILE  writes one self-contained page to FILE, for checking before it goes live
+"""
+import base64, csv, datetime as dt, html, json, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.join(HERE, 'data'); SITE = os.path.join(HERE, 'site')
+CFG = json.load(open(os.path.join(HERE, 'config.json')))
+URL = CFG['url']
+SEG = {'price': ['CHF <200', 'CHF 200-500', 'CHF 500-3,000', 'CHF >3,000'],
+       'material': ['Precious metals', 'Bimetallic', 'Steel', 'Other metals', 'Other materials'],
+       'movement': ['Mechanical', 'Quartz']}
+MK = ['USA', 'China', 'Hong Kong', 'Japan', 'United Kingdom', 'Singapore', 'France', 'UAE', 'Germany', 'Italy']
+MONTHS = 'January February March April May June July August September October November December'.split()
+
+
+def read(name):
+    with open(os.path.join(DATA, name), newline='') as f: return list(csv.DictReader(f))
+
+
+def month_name(ym): y, m = ym.split('-'); return f'{MONTHS[int(m) - 1]} {y}'
+def day_name(d): d = dt.date.fromisoformat(d); return f'{d.day} {MONTHS[d.month - 1]} {d.year}'
+
+
+state = json.load(open(os.path.join(DATA, 'state.json'))); latest = state['latest']; LY, LM = map(int, latest.split('-'))
+due = [d for d, mon in state.get('schedule', []) if dt.datetime.strptime(mon, '%B %Y').strftime('%Y-%m') > latest]
+next_due = min(due) if due else ''
+
+# ---- shape the tables
+start = 2013 * 12; end = LY * 12 + LM - 1; N = end - start + 1
+wm = {}
+for r in read('watches_monthly.csv'):
+    i = int(r['year']) * 12 + int(r['month']) - 1 - start
+    wm.setdefault(r['breakdown'], {}).setdefault(r['segment'], [None] * N)[i] = [float(r['value_mil_chf']), float(r['units_thousand'])]
+mm = {}
+for r in read('markets_monthly.csv'):
+    if r['breakdown'] == 'market':
+        i = int(r['year']) * 12 + int(r['month']) - 1 - start
+        mm.setdefault(r['area'], [None] * N)[i] = float(r['value_mil_chf'])
+for k, d in list(wm.items()) + [('markets', mm)]:
+    for s, v in d.items():
+        if None in v: raise SystemExit(f'{k} / {s}: a month is missing')
+wy = {}
+for r in read('watches_yearly.csv'):
+    wy.setdefault(r['breakdown'], {}).setdefault(r['segment'], {})[int(r['year'])] = [float(r['value_mil_chf']), float(r['units_thousand'])]
+my = {}
+for r in read('markets_yearly.csv'): my.setdefault(r['area'], {})[int(r['year'])] = float(r['value_mil_chf'])
+tot = [[int(r['year']), float(r['total_value_mil_chf']), float(r['watches_thousand']), float(r['watches_value_mil_chf'])] for r in read('totals_yearly.csv')]
+cc = read('watches_by_country_customs.csv'); cc_last = list(cc[0])[-1]
+
+last12 = lambda a, j=0, back=0: sum((x[j] if isinstance(x, list) else x) for x in a[N - 12 - back:N - back])
+W = wm['price']['All watches']
+v12, v12p = last12(mm['World']), last12(mm['World'], back=12)
+u12, u12p = last12(W, 1), last12(W, 1, 12)
+p12 = last12(W, 0) * 1000 / u12
+first = tot[0]; p0 = first[3] * 1000 / first[2]
+best_v = max(sum(mm['World'][i - 12:i]) for i in range(12, N + 1))
+best_u_y = max(tot, key=lambda t: t[2])
+mv, mvp = mm['World'][-1], mm['World'][-13]; mu, mup = W[-1][1], W[-13][1]
+pct = lambda a, b: 100 * (a / b - 1)
+sgn = lambda x: f'{"+" if x > 0 else "−" if x < 0 else ""}{abs(x):.1f}%'
+updown = lambda x: f'{"up" if x >= 0 else "down"} {abs(x):.1f}%'
+
+headline = f'{v12 / first[1]:.1f} times the money, {abs(pct(u12, first[2])):.0f}% {"fewer" if u12 < first[2] else "more"} watches'
+gap = 100 * (1 - v12 / best_v)
+near = 'the most ever recorded over 12 months' if gap < .005 else f'{gap:.1f}% below the record' if gap < 3 else f'{gap:.0f}% below the record'
+standfirst = (f'In 2000, Switzerland exported {first[2] / 1000:.1f} million watches. In the 12 months to {month_name(latest)} it exported {u12 / 1000:.1f} million. '
+              f'Over the same stretch, the value of its watch exports went from CHF {first[1] / 1000:.1f}bn to CHF {v12 / 1000:.1f}bn, {near}. '
+              f'A good year in francs says very little about how many people are buying Swiss watches, so every chart here lets you look at both.')
+tiles = [
+    ('Export value, last 12 months', f'CHF {v12 / 1000:.1f}bn', f'{updown(pct(v12, v12p))} on the year before'),
+    ('Watches exported, last 12 months', f'{u12 / 1000:.1f}m', f'{updown(pct(u12, u12p))} on the year before, {abs(pct(u12, best_u_y[2])):.0f}% below {best_u_y[0]}'),
+    ('Average export price of a watch', f'CHF {p12:,.0f}', f'CHF {p0:,.0f} in 2000'),
+    (f'{month_name(latest)} alone', f'CHF {mv / 1000:.2f}bn', f'{updown(pct(mv, mvp))} on {month_name(f"{LY - 1}-{LM:02d}")}. Watches: {mu / 1000:.2f}m, {updown(pct(mu, mup))}'),
+]
+tiles_html = ''.join(f'<div class="tile"><span class="tl">{html.escape(a)}</span><span class="tv">{html.escape(b)}</span><span class="td">{html.escape(c)}</span></div>' for a, b, c in tiles)
+
+# ---- small files for the embedded charts: one per chart, always at the same address
+os.makedirs(os.path.join(SITE, 'c'), exist_ok=True)
+
+
+def feed(name, head, rows):
+    with open(os.path.join(SITE, 'c', name + '.csv'), 'w', newline='') as f:
+        w = csv.writer(f, lineterminator='\n'); w.writerow(head); w.writerows(rows)
+
+
+NAMES = {'CHF <200': 'Under CHF 200', 'CHF 200-500': 'CHF 200 to 500', 'CHF 500-3,000': 'CHF 500 to 3,000', 'CHF >3,000': 'Over CHF 3,000'}
+roll = lambda a, i, j=None: sum((x if j is None else x[j]) for x in a[i - 11:i + 1])
+month = lambda i: f'{(start + i) // 12}-{(start + i) % 12 + 1:02d}-01'
+feed('value', ['Year', 'CHF billion'], [[t[0], round(t[1] / 1000, 2)] for t in tot] + [['Latest 12 months', round(v12 / 1000, 2)]])
+feed('watches', ['Year', 'Million watches'], [[t[0], round(t[2] / 1000, 2)] for t in tot] + [['Latest 12 months', round(u12 / 1000, 2)]])
+feed('average', ['Year', 'CHF'], [[t[0], round(t[3] * 1000 / t[2])] for t in tot] + [['Latest 12 months', round(p12)]])
+P = wm['price']
+for name, j in (('share-watches', 1), ('share-value', 0)):
+    sh = lambda s, i: 100 * roll(P[s], i, j) / roll(P['All watches'], i, j)
+    feed(name, ['Month'] + [NAMES[s] for s in SEG['price']], [[month(i)] + [round(sh(s, i) - sh(s, 11), 2) for s in SEG['price']] for i in range(11, N)])
+big = ['USA', 'China', 'Hong Kong', 'Japan', 'United Kingdom']
+ms = lambda a, i: 100 * roll(mm[a], i) / roll(mm['World'], i)
+feed('share-markets', ['Month'] + big, [[month(i)] + [round(ms(a, i) - ms(a, 11), 2) for a in big] for i in range(11, N)])
+
+page = open(os.path.join(HERE, 'template.html'), encoding='utf8').read().replace('__CHARTS__', open(os.path.join(HERE, 'charts.js'), encoding='utf8').read())
+D = {'latest': latest, 'start': 2013, 'n': N, 'seg': SEG, 'mk': MK, 'tot': tot, 'wm': wm, 'wy': wy, 'mm': mm, 'my': my, 'cc': [list(r.values()) for r in cc], 'ccHead': list(cc[0]), 'url': URL, 'note': CFG.get('market_note', '')}
+jsonld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': 'Swiss watch exports in charts', 'url': URL, 'dateModified': state['updated'],
+          'description': 'Swiss watch exports by value and number of watches: by price, metal, movement and market. Yearly since 2000, monthly since January 2013.',
+          'publisher': {'@type': 'Organization', 'name': 'ScrewDownCrown', 'url': 'https://www.screwdowncrown.com'}}
+sub = {'__TITLE__': f'Swiss Watch Exports to {month_name(latest)}: Every Chart · SDC', '__DESC__': html.escape(f'Swiss watch exports in charts, updated every month: value, number of watches, price, metal, movement and market since 2000. Latest: {month_name(latest)}.'),
+       '__URL__': URL, '__LATEST__': month_name(latest), '__UPDATED__': day_name(state['updated']), '__NEXT__': f' · next figures due {day_name(next_due)}' if next_due else '',
+       '__HEADLINE__': headline, '__STANDFIRST__': html.escape(standfirst), '__TILES__': tiles_html, '__CREDIT__': CFG.get('credit_html', ''),
+       '__CCLAST__': html.escape(cc_last), '__JSONLD__': json.dumps(jsonld), '__ANALYTICS__': CFG.get('analytics_html', ''), '__DATA__': base64.b64encode(json.dumps(D, separators=(',', ':')).encode()).decode()}
+for k, v in sub.items(): page = page.replace(k, v)
+if len(sys.argv) > 2 and sys.argv[1] == '--preview':
+    b64 = lambda p, t: f'data:{t};base64,' + base64.b64encode(open(os.path.join(SITE, p), 'rb').read()).decode()
+    page = page.replace('/brand/sdc-exports.svg', b64('brand/sdc-exports.svg', 'image/svg+xml')).replace('href="/brand/favicon.svg"', f'href="{b64("brand/favicon.svg", "image/svg+xml")}"')
+    open(sys.argv[2], 'w', encoding='utf8').write(page)
+else:
+    open(os.path.join(SITE, 'index.html'), 'w', encoding='utf8').write(page)
+    open(os.path.join(SITE, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{URL}</loc><lastmod>{state["updated"]}</lastmod></url></urlset>\n')
+    bots = 'GPTBot CCBot Google-Extended ClaudeBot anthropic-ai Bytespider meta-externalagent Applebot-Extended cohere-ai'.split()
+    open(os.path.join(SITE, 'robots.txt'), 'w').write(''.join(f'User-agent: {b}\nDisallow: /\n\n' for b in bots) + f'User-agent: *\nAllow: /\n\nSitemap: {URL}sitemap.xml\n')
+print(headline); print(standfirst); [print(' |', *t) for t in tiles]; print('next due', next_due)
