@@ -88,9 +88,9 @@ def feed(name, head, rows):
 NAMES = {'CHF <200': 'Under CHF 200', 'CHF 200-500': 'CHF 200 to 500', 'CHF 500-3,000': 'CHF 500 to 3,000', 'CHF >3,000': 'Over CHF 3,000'}
 roll = lambda a, i, j=None: sum((x if j is None else x[j]) for x in a[i - 11:i + 1])
 month = lambda i: f'{(start + i) // 12}-{(start + i) % 12 + 1:02d}-01'
-feed('value', ['Year', 'CHF billion'], [[t[0], round(t[1] / 1000, 2)] for t in tot] + [['Latest 12 months', round(v12 / 1000, 2)]])
-feed('watches', ['Year', 'Million watches'], [[t[0], round(t[2] / 1000, 2)] for t in tot] + [['Latest 12 months', round(u12 / 1000, 2)]])
-feed('average', ['Year', 'CHF'], [[t[0], round(t[3] * 1000 / t[2])] for t in tot] + [['Latest 12 months', round(p12)]])
+feed('value', ['Year', 'CHF billion'], [[t[0], round(t[1] / 1000, 2)] for t in tot] + [['Latest', round(v12 / 1000, 2)]])
+feed('watches', ['Year', 'Million watches'], [[t[0], round(t[2] / 1000, 2)] for t in tot] + [['Latest', round(u12 / 1000, 2)]])
+feed('average', ['Year', 'CHF'], [[t[0], round(t[3] * 1000 / t[2])] for t in tot] + [['Latest', round(p12)]])
 P = wm['price']
 for name, j in (('share-watches', 1), ('share-value', 0)):
     sh = lambda s, i: 100 * roll(P[s], i, j) / roll(P['All watches'], i, j)
