@@ -55,6 +55,10 @@ h2{font-size:30px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
 .legend i{width:12px;height:12px;border-radius:2px;display:inline-block}.legend i.ln{height:3px;width:16px}
 .plot{position:relative}.plot svg{display:block;width:100%;height:auto;overflow:visible;outline-offset:4px}
 .plot svg:focus-visible{outline:2px solid var(--od)}
+.turn{display:none;font:12.5px/1.4 system-ui,sans-serif;color:var(--od);margin:8px 0 0}
+.phone{display:none;font:14px/1.45 system-ui,sans-serif;background:#fff;border:1px solid var(--line);border-left:4px solid var(--o);border-radius:4px;padding:10px 13px;margin:0}
+@media (max-width:600px) and (orientation:portrait){.turn,.phone{display:block}}
+.play{font:600 14px system-ui,sans-serif;background:var(--od);color:#fff;border:0;border-radius:4px;padding:9px 15px;margin:4px 0 10px;cursor:pointer}.play span{font-size:11px;margin-right:4px}
 .foot{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border-top:1px solid #f1e8d2;margin-top:10px;padding-top:8px;font:12.5px/1.5 system-ui,sans-serif;color:var(--soft)}
 .foot .src{flex:1 1 240px}.grid .foot .src{flex:1 1 100%}
 .foot button{font:inherit;color:var(--od);background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
@@ -68,10 +72,12 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(
 .notes{max-width:44em}.notes li{margin-bottom:9px}.notes ul{padding-left:20px;margin:8px 0}
 footer{font:13px/1.6 system-ui,sans-serif;color:var(--soft);padding:34px 0 60px}footer a{color:var(--od);font-weight:600}
 a{color:var(--od)}
-@media (max-width:820px){.grid{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.tile:nth-child(3){border-left:0;padding-left:0}.tile:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:960px){.grid{grid-template-columns:1fr}}
+@media (max-height:500px){nav{position:static}}
+@media (max-width:820px){.tiles{grid-template-columns:1fr 1fr}.tile:nth-child(3){border-left:0;padding-left:0}.tile:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:480px){body{font-size:16px}.card{padding:14px 13px 10px}.wrap{padding:0 14px}.tv{font-size:24px}.tile{padding:12px 12px}.stand{font-size:17px}h1{margin-top:26px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{nav,.foot button,.bar{display:none}}
+@media print{nav,.foot button,.bar,.play{display:none}}
 </style>
 </head>
 <body>
@@ -79,22 +85,39 @@ a{color:var(--od)}
   <p class="logo"><a href="/"><img src="/brand/sdc-exports.svg" alt="SDC Exports" height="44"></a>Swiss watch exports to __LATEST__ · updated __UPDATED____NEXT__</p>
   <a class="sub" href="https://www.screwdowncrown.com/subscribe" target="_blank" rel="noopener">Subscribe to SDC</a>
 </div></header>
-<nav aria-label="Sections"><div class="wrap"><a href="#long-run">Since 2000</a><a href="#what">What kind of watch</a><a href="#where">Where they go</a><a href="#months">Month by month</a><a href="#notes">How to read this</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a href="#picture">One picture</a><a href="#year">This year</a><a href="#long-run">Since 2000</a><a href="#what">What kind of watch</a><a href="#where">Where they go</a><a href="#months">Month by month</a><a href="#history">Since 1913</a><a href="#notes">How to read this</a></div></nav>
 <main class="wrap">
 <h1>__HEADLINE__</h1>
 <p class="stand">__STANDFIRST__</p>
 <div class="tiles">__TILES__</div>
 
+<p class="phone">On a phone? Turn it sideways, or open this page on a bigger screen, and the charts will show more detail.</p>
+
+<section id="picture">
+<h2>Since 2000, in one picture</h2>
+<div class="card" id="trail"></div>
+</section>
+
+<section id="year">
+<h2>This year against every other year</h2>
+<p class="intro">Pick what to follow. Both charts will change, and they'll move on by a month each time the federation publishes.</p>
+<div class="bar" id="f-year"></div>
+<div class="grid"><div class="card" id="race"></div><div class="card" id="same-point"></div></div>
+</section>
+
 <section id="long-run">
 <h2>Since 2000</h2>
-<p class="intro">Same industry, same years, two very different pictures. In the column charts, the last column is the latest 12 months.</p>
+<p class="intro">Same industry, same years, two very different pictures. __COLUMNS__</p>
 <div class="grid"><div class="card" id="value"></div><div class="card" id="watches"></div></div>
-<div class="grid"><div class="card" id="average"></div><div class="card" id="extra"></div></div>
+<div class="grid"><div class="card" id="average"></div><div class="card" id="growth"></div></div>
+<div class="card" id="extra"></div>
 </section>
 
 <section id="what">
 <h2>What kind of watch</h2>
-<p class="intro">Pick how to split the watches, and whether to count watches or francs. All four charts below will follow.</p>
+<div class="bar" id="f-hundred"></div>
+<div class="card" id="hundred"></div>
+<p class="intro">Now pick how to split the watches, and whether to count watches or francs. All four charts below will follow.</p>
 <div class="bar" id="f-what"></div>
 <div class="card" id="share"></div>
 <div class="card" id="share-change"></div>
@@ -105,6 +128,7 @@ a{color:var(--od)}
 <section id="where">
 <h2>Where they go</h2>
 <p class="intro">These are the ten biggest markets, by the value of everything the industry ships there, parts and movements included. Where a watch is sent is not always where it's sold: Hong Kong and Singapore pass plenty of them on.</p>
+<div class="card" id="ranks"></div>
 <div class="bar" id="f-where"></div>
 <div class="card" id="markets"></div>
 <div class="grid"><div class="card" id="market-change"></div><div class="card" id="peaks"></div></div>
@@ -118,6 +142,12 @@ a{color:var(--od)}
 <div class="card" id="heat"></div>
 </section>
 
+<section id="history">
+<h2>Since 1913</h2>
+<p class="intro">Switzerland used to send out far more than this. The count here includes loose movements, because that's how the old figures were kept, so it's a little higher than the finished watches in the rest of this page.</p>
+<div class="card" id="long"></div>
+</section>
+
 <section id="notes">
 <h2>How to read these numbers</h2>
 <div class="notes"><ul>
@@ -127,7 +157,7 @@ a{color:var(--od)}
 <li><b>Totals and splits differ slightly.</b> Export value and the market figures include movements, cases, parts and clocks. The price, metal and movement splits, and the average price, are for finished watches only.</li>
 <li><b>Some years have no split.</b> The federation didn't publish prices or metals for every year before 2012. Those years are left blank here, because filling them in would mean guessing.</li>
 <li><b>Old figures change.</b> The federation corrects past months, and this page always uses its latest version. In December 2026 it moved CHF 443m of January to October 2026 exports out of France and mostly into Spain, Italy, Germany and Belgium, so be careful with any single EU country for 2026.</li>
-<li><b>“Latest 12 months”</b> adds up the most recent 12, which avoids comparing a full year with a part of one.</li>
+<li><b>“12 months to __LATEST__”</b> adds up the most recent 12 months, which avoids comparing a full year with a part of one.</li>
 </ul></div>
 </section>
 </main>

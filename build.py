@@ -87,10 +87,12 @@ def feed(name, head, rows):
 
 NAMES = {'CHF <200': 'Under CHF 200', 'CHF 200-500': 'CHF 200 to 500', 'CHF 500-3,000': 'CHF 500 to 3,000', 'CHF >3,000': 'Over CHF 3,000'}
 roll = lambda a, i, j=None: sum((x if j is None else x[j]) for x in a[i - 11:i + 1])
+# the last column: the 12 months to the latest month, which replaces the calendar year when that month is December
+LAST = f'to {MONTHS[LM - 1][:3]} {LY}'; years = [t for t in tot if not (LM == 12 and t[0] == LY)]
 month = lambda i: f'{(start + i) // 12}-{(start + i) % 12 + 1:02d}-01'
-feed('value', ['Year', 'CHF billion'], [[t[0], round(t[1] / 1000, 2)] for t in tot] + [['Latest', round(v12 / 1000, 2)]])
-feed('watches', ['Year', 'Million watches'], [[t[0], round(t[2] / 1000, 2)] for t in tot] + [['Latest', round(u12 / 1000, 2)]])
-feed('average', ['Year', 'CHF'], [[t[0], round(t[3] * 1000 / t[2])] for t in tot] + [['Latest', round(p12)]])
+feed('value', ['Year', 'CHF billion'], [[t[0], round(t[1] / 1000, 2)] for t in years] + [[LAST, round(v12 / 1000, 2)]])
+feed('watches', ['Year', 'Million watches'], [[t[0], round(t[2] / 1000, 2)] for t in years] + [[LAST, round(u12 / 1000, 2)]])
+feed('average', ['Year', 'CHF'], [[t[0], round(t[3] * 1000 / t[2])] for t in years] + [[LAST, round(p12)]])
 P = wm['price']
 for name, j in (('share-watches', 1), ('share-value', 0)):
     sh = lambda s, i: 100 * roll(P[s], i, j) / roll(P['All watches'], i, j)
@@ -100,12 +102,12 @@ ms = lambda a, i: 100 * roll(mm[a], i) / roll(mm['World'], i)
 feed('share-markets', ['Month'] + big, [[month(i)] + [round(ms(a, i) - ms(a, 11), 2) for a in big] for i in range(11, N)])
 
 page = open(os.path.join(HERE, 'template.html'), encoding='utf8').read().replace('__CHARTS__', open(os.path.join(HERE, 'charts.js'), encoding='utf8').read())
-D = {'latest': latest, 'start': 2013, 'n': N, 'seg': SEG, 'mk': MK, 'tot': tot, 'wm': wm, 'wy': wy, 'mm': mm, 'my': my, 'cc': [list(r.values()) for r in cc], 'ccHead': list(cc[0]), 'url': URL, 'note': CFG.get('market_note', '')}
+D = {'latest': latest, 'start': 2013, 'n': N, 'seg': SEG, 'mk': MK, 'tot': tot, 'wm': wm, 'wy': wy, 'mm': mm, 'my': my, 'cc': [list(r.values()) for r in cc], 'ccHead': list(cc[0]), 'long': [[int(r['year']), float(r['watches_and_movements_million'])] for r in read('long_run.csv')], 'url': URL, 'note': CFG.get('market_note', '')}
 jsonld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': 'Swiss watch exports in charts', 'url': URL, 'dateModified': state['updated'],
           'description': 'Swiss watch exports by value and number of watches: by price, metal, movement and market. Yearly since 2000, monthly since January 2013.',
           'publisher': {'@type': 'Organization', 'name': 'ScrewDownCrown', 'url': 'https://www.screwdowncrown.com'}}
 sub = {'__TITLE__': f'Swiss Watch Exports to {month_name(latest)}: Every Chart · SDC', '__DESC__': html.escape(f'Swiss watch exports in charts, updated every month: value, number of watches, price, metal, movement and market since 2000. Latest: {month_name(latest)}.'),
-       '__URL__': URL, '__LATEST__': month_name(latest), '__UPDATED__': day_name(state['updated']), '__NEXT__': f' · next figures due {day_name(next_due)}' if next_due else '',
+       '__URL__': URL, '__LATEST__': month_name(latest), '__COLUMNS__': 'Every column is a calendar year, and the latest one is in orange.' if LM == 12 else f'Every column is a calendar year, except the last one in orange, which covers the 12 months to {month_name(latest)}.', '__UPDATED__': day_name(state['updated']), '__NEXT__': f' · next figures due {day_name(next_due)}' if next_due else '',
        '__HEADLINE__': headline, '__STANDFIRST__': html.escape(standfirst), '__TILES__': tiles_html, '__CREDIT__': CFG.get('credit_html', ''),
        '__CCLAST__': html.escape(cc_last), '__JSONLD__': json.dumps(jsonld), '__ANALYTICS__': CFG.get('analytics_html', ''), '__DATA__': base64.b64encode(json.dumps(D, separators=(',', ':')).encode()).decode()}
 for k, v in sub.items(): page = page.replace(k, v)
