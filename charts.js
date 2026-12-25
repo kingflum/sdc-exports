@@ -1,7 +1,7 @@
 const D=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(window.__x),c=>c.charCodeAt(0))));
 /* Charts for the exports page. Plain SVG, no libraries. */
 const C={o:'#E85D0C',a:'#E3A83C',b:'#1F6FB2',l:'#55A5E0',p:'#7A5BB5',g:'#cfc8b8',ink:'#2a2118',soft:'#6d5e46',grid:'#efe9dc',axis:'#b9ae97'};
-const COL={price:[C.b,C.l,C.a,C.o],material:[C.o,C.a,C.b,C.l,C.p],movement:[C.o,C.b]};
+const COL={price:[C.p,C.l,C.a,C.o],material:[C.o,C.a,C.b,C.l,C.p],movement:[C.o,C.b]};
 const NAME={'CHF <200':'Under CHF 200','CHF 200-500':'CHF 200 to 500','CHF 500-3,000':'CHF 500 to 3,000','CHF >3,000':'Over CHF 3,000','Precious metals':'Gold and platinum','Bimetallic':'Two-tone'};
 const nm=s=>NAME[s]||s, low=s=>/^CHF/.test(s)?s:s[0].toLowerCase()+s.slice(1), MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const N=D.n, ymi=i=>[D.start+Math.floor(i/12),i%12], mon=i=>{const[y,m]=ymi(i);return MON[m]+' '+y}, L12='12 months to '+mon(N-1);
