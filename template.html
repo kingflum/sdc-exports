@@ -56,6 +56,9 @@ h2{font-size:30px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
 .plot{position:relative}.plot svg{display:block;width:100%;height:auto;overflow:visible;outline-offset:4px}
 .plot svg:focus-visible{outline:2px solid var(--od)}
 .turn{display:none;font:12.5px/1.4 system-ui,sans-serif;color:var(--od);margin:8px 0 0}
+.points{font-size:18px;max-width:44em;margin:0 0 18px;padding-left:20px}.points li{margin-bottom:7px}.points li::marker{color:var(--o)}
+.caveat{font:15px/1.5 system-ui,sans-serif;max-width:50em;margin:0 0 20px;padding:11px 14px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--o);border-radius:4px}
+[hidden]{display:none!important}
 .phone{display:none;font:14px/1.45 system-ui,sans-serif;background:#fff;border:1px solid var(--line);border-left:4px solid var(--o);border-radius:4px;padding:10px 13px;margin:0}
 @media (max-width:600px) and (orientation:portrait){.turn,.phone{display:block}}
 .play{font:600 14px system-ui,sans-serif;background:var(--od);color:#fff;border:0;border-radius:4px;padding:9px 15px;margin:4px 0 10px;cursor:pointer}.play span{font-size:11px;margin-right:4px}
@@ -86,13 +89,22 @@ a{color:var(--od)}
   <p class="logo"><a href="/"><img src="/brand/sdc-exports.svg" alt="SDC Exports" height="44"></a>Swiss watch exports to __LATEST__ · updated __UPDATED____NEXT__</p>
   <a class="sub" href="https://www.screwdowncrown.com/subscribe" target="_blank" rel="noopener">Subscribe to SDC</a>
 </div></header>
-<nav aria-label="Sections"><div class="wrap"><a href="#picture">One picture</a><a href="#year">This year</a><a href="#long-run">Since 2000</a><a href="#what">What kind of watch</a><a href="#where">Where they go</a><a href="#months">Month by month</a><a href="#history">Since 1913</a><a href="#notes">How to read this</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a href="#money">The money</a><a href="#picture">One picture</a><a href="#year">This year</a><a href="#long-run">Since 2000</a><a href="#what">What kind of watch</a><a href="#where">Where they go</a><a href="#months">Month by month</a><a href="#history">Since 1913</a><a href="#notes">How to read this</a></div></nav>
 <main class="wrap">
 <h1>__HEADLINE__</h1>
 <p class="stand">__STANDFIRST__</p>
-<div class="tiles">__TILES__</div>
+<ul class="points">__POINTS__</ul>
+<p class="caveat"><b>These are export prices, before the shop adds its margin.</b> And they count watches shipped out of Switzerland, whether or not anyone has bought them yet.</p>
+<div class="bar basis top"></div>
+__TILES__
 
 <p class="phone">On a phone? Turn it sideways, or open this page on a bigger screen, and the charts will show more detail.</p>
+
+<section id="money">
+<h2>Where the money comes from</h2>
+<div class="bar" id="f-hundred"></div>
+<div class="card" id="hundred"></div>
+</section>
 
 <section id="picture">
 <h2>Since 2000, in one picture</h2>
@@ -108,7 +120,10 @@ a{color:var(--od)}
 
 <section id="long-run">
 <h2>Since 2000</h2>
-<p class="intro">Same industry, same years, two very different pictures. __COLUMNS__</p>
+<p class="intro">Same industry, same years, two very different pictures.</p>
+__COLUMNS__
+<div class="bar basis"></div>
+<div class="bar" id="f-money"></div>
 <div class="grid"><div class="card" id="value"></div><div class="card" id="watches"></div></div>
 <div class="grid"><div class="card" id="average"></div><div class="card" id="growth"></div></div>
 <div class="card" id="extra"></div>
@@ -116,13 +131,11 @@ a{color:var(--od)}
 
 <section id="what">
 <h2>What kind of watch</h2>
-<div class="bar" id="f-hundred"></div>
-<div class="card" id="hundred"></div>
-<p class="intro">Now pick how to split the watches, and whether to count watches or francs. All the charts below will follow.</p>
+<p class="intro">Pick how to split the watches, and whether to count watches or francs. All the charts in this part will follow.</p>
+<div class="bar basis"></div>
 <div class="bar" id="f-what"></div>
 <div class="card" id="share"></div>
 <div class="card" id="share-change"></div>
-<div class="card" id="share-since"></div>
 <div class="bar" id="f-view"></div>
 <div class="card" id="levels"></div>
 </section>
@@ -130,6 +143,8 @@ a{color:var(--od)}
 <section id="where">
 <h2>Where they go</h2>
 <p class="intro">These are the ten biggest markets, by the value of everything the industry ships there, parts and movements included. Where a watch is sent is not always where it's sold: Hong Kong and Singapore pass plenty of them on.</p>
+<div class="bar basis"></div>
+<div class="bar" id="f-rank"></div>
 <div class="card" id="ranks"></div>
 <div class="bar" id="f-where"></div>
 <div class="card" id="markets"></div>
@@ -146,20 +161,21 @@ a{color:var(--od)}
 
 <section id="history">
 <h2>Since 1913</h2>
-<p class="intro">Switzerland used to send out far more than this. The count here includes loose movements, because that's how the old figures were kept, so it's a little higher than the finished watches in the rest of this page.</p>
+<p class="intro">Switzerland used to send out far more than this. The count here includes loose movements, because that's how the old figures were kept, so it's about a fifth higher than the finished watches in the rest of this page.</p>
 <div class="card" id="long"></div>
 </section>
 
 <section id="notes">
 <h2>How to read these numbers</h2>
 <div class="notes"><ul>
-<li><b>They're export prices.</b> Roughly what the brand charges before the shop adds its margin, in Swiss francs, with no adjustment for inflation.</li>
+<li><b>They're export prices.</b> Roughly what the brand charges before the shop adds its margin, in Swiss francs. The charts are not adjusted for inflation, unless you switch the money charts to francs after inflation or to dollars. Both of those use monthly figures from the Swiss National Bank.</li>
 <li><b>They count watches leaving Switzerland.</b> A watch in a shop window or a warehouse has already been counted, whether or not anyone bought it.</li>
 <li><b>They cover the whole industry in one lump.</b> The federation doesn't publish figures for any brand or group, so a good month for Rolex can hide a bad one for everybody else.</li>
-<li><b>Totals and splits differ slightly.</b> Export value and the market figures include movements, cases, parts and clocks. The price, metal and movement splits, and the average price, are for finished watches only.</li>
+<li><b>Totals and splits differ slightly.</b> Export value and the market figures include movements, cases, parts and clocks. The price, metal and movement splits, and the average price, are for finished watches only, which is why they add up to a little less.</li>
+<li><b>The price groups never move.</b> CHF 3,000 in 2000 and CHF 3,000 now are the same line, so when a brand puts its prices up, some of its watches move into a higher group without changing at all.</li>
 <li><b>Some years have no split.</b> The federation didn't publish prices or metals for every year before 2012. Those years are left blank here, because filling them in would mean guessing.</li>
 <li><b>Old figures change.</b> The federation corrects past months, and this page always uses its latest version. In December 2026 it moved CHF 443m of January to October 2026 exports out of France and mostly into Spain, Italy, Germany and Belgium, so be careful with any single EU country for 2026.</li>
-<li><b>“12 months to __LATEST__”</b> adds up the most recent 12 months, which avoids comparing a full year with a part of one.</li>
+<li><b>Calendar years, or the last 12 months.</b> Long comparisons here use full calendar years. This year is compared with the same months of last year. If you switch to the last 12 months, the latest column covers the 12 months to __LATEST__, whichever year they fall in.</li>
 </ul></div>
 </section>
 </main>

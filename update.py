@@ -90,6 +90,22 @@ def overdue(state):
         raise SystemExit(f'New figures were due on {min(nxt)} and have not been found. Check the federation page.')
 
 
+def prices():
+    """Swiss consumer prices and the dollar rate, monthly since 2000, from the Swiss National Bank. Used only for the money switch."""
+    def cube(name, want):
+        out = {}
+        for line in get(f'https://data.snb.ch/api/cube/{name}/data/csv/en').decode('utf-8-sig').splitlines():
+            p = [x.strip('"') for x in line.split(';')]
+            if len(p) == len(want) + 2 and p[1:-1] == want and p[-1] and p[0] >= '2000': out[p[0]] = float(p[-1])
+        return out
+    cpi, fx = cube('plkopr', ['LD2010100']), cube('devkum', ['M0', 'USD1'])
+    both = sorted(set(cpi) & set(fx))
+    if len(both) < 300 or both[0] != '2000-01' or not all(.5 < fx[k] < 2 for k in both): raise ValueError('the Swiss National Bank series look wrong')
+    with open(os.path.join(DATA, 'prices_monthly.csv'), 'w', newline='') as f:
+        w = csv.writer(f, lineterminator='\n'); w.writerow(['year', 'month', 'swiss_consumer_prices', 'francs_per_dollar'])
+        for k in both: w.writerow([int(k[:4]), int(k[5:]), f'{cpi[k]:.4f}', f'{fx[k]:.5f}'])
+
+
 def main():
     local = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == '--local' else None
     state_file = os.path.join(DATA, 'state.json')
@@ -154,6 +170,8 @@ def main():
 
 
 if __name__ == '__main__':
+    try: prices()
+    except (OSError, ValueError) as e: print('Kept the old inflation and dollar figures:', e)
     try: main()
     except OSError as e:   # site down or unreachable: leave everything as it was and try again at the next update
         print('Could not reach the federation site:', e)
